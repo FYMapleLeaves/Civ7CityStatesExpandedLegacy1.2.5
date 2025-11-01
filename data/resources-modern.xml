@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<GameModifiers>
+
+		<Row ModifierId="MOD_ML_HYBRID_RICE_CITY_FLAT_FOOD"/>
+		<Row ModifierId="MOD_ML_HYBRID_RICE_CITY_FOOD"/>
+
+		<Row ModifierId="MOD_ML_CHAMPAGNE_CITY_FLAT_HAPPINESS"/>
+		<Row ModifierId="MOD_ML_CHAMPAGNE_CITY_HAPPINESS"/>
+
+        <Row ModifierId="MOD_ML_RARE_EARTHS_CITY_SCIENCE"/>
+        <Row ModifierId="MOD_ML_RARE_EARTHS_CITY_PRODUCTION"/>
+	
+	</GameModifiers>
+	<TradeYields>
+
+	</TradeYields>
+	<ModifierMetadatas>
+
+		<Row ModifierId="MOD_ML_HYBRID_RICE_CITY_FLAT_FOOD" FieldName="ResourceType" String="RESOURCE_ML_HYBRID_RICE"/>
+		<Row ModifierId="MOD_ML_HYBRID_RICE_CITY_FOOD" FieldName="ResourceType" String="RESOURCE_ML_HYBRID_RICE"/>
+
+		<Row ModifierId="MOD_ML_CHAMPAGNE_CITY_FLAT_HAPPINESS" FieldName="ResourceType" String="RESOURCE_ML_CHAMPAGNE"/>
+		<Row ModifierId="MOD_ML_CHAMPAGNE_CITY_HAPPINESS" FieldName="ResourceType" String="RESOURCE_ML_CHAMPAGNE"/>
+
+		<Row ModifierId="MOD_ML_RARE_EARTHS_CITY_SCIENCE" FieldName="ResourceType" String="RESOURCE_ML_RARE_EARTHS"/>
+        <Row ModifierId="MOD_ML_RARE_EARTHS_CITY_PRODUCTION" FieldName="ResourceType" String="RESOURCE_ML_RARE_EARTHS"/>
+
+	</ModifierMetadatas>
+	<Pseudoyields>
+	
+	</Pseudoyields>
+	<ResourceClassApplicableLegacyPaths>
+
+	</ResourceClassApplicableLegacyPaths>
+</Database>

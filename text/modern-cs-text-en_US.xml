@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <EnglishText>
+    
+    <!-- resource -->
+    <Row Tag="LOC_MOD_RESOURCE_ML_HYBRID_RICE_TOOLTIP" >
+      <Text>+10[icon:YIELD_FOOD] Food, +10%[icon:YIELD_FOOD] Food</Text>
+    </Row>
+    <Row Tag="LOC_MOD_RESOURCE_ML_CHAMPAGNE_TOOLTIP" >
+      <Text>+10[icon:YIELD_HAPPINESS] Happiness, +10%[icon:YIELD_HAPPINESS] Happiness</Text>
+    </Row>
+    <Row Tag="LOC_MOD_RESOURCE_ML_RARE_EARTHS_TOOLTIP" >
+      <Text>+10%[icon:YIELD_SCIENCE] Science, +10%[icon:YIELD_PRODUCTION] Production</Text>
+    </Row>
+
+    <!-- unit -->
+
+    
+    <!-- Agricultural -->
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_1_NAME" >
+      <Text>Hybrid Rice</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_1_DESCRIPTION" >
+      <Text>Receive the Hybrid Rice [icon:RADIAL_RESOURCES]Resource in the [icon:NOTIFICATION_SELECT_CAPITAL]Capital. Hybrid Rice provides +10[icon:YIELD_FOOD] Food and +10%[icon:YIELD_FOOD] Food.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_2_NAME" >
+      <Text>Agricultural products market</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_2_DESCRIPTION" >
+      <Text>+3 [icon:YIELD_FOOD]Food on Grocers for each [icon:CITYSTATE]Agricultural City-State you are Suzerain of.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_3_NAME" >
+      <Text>Polarized Development</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_3_DESCRIPTION" >
+      <Text>+50% Growth Rate in your [icon:NOTIFICATION_SELECT_CAPITAL] Capital. Receive a [icon:YIELD_POPULATION]Population in your [icon:NOTIFICATION_SELECT_CAPITAL] Capital.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_4_NAME" >
+      <Text>Abundance</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_4_DESCRIPTION" >
+      <Text>+1[icon:SETTLEMENT_LIMIT]Settlement Limit.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_5_NAME" >
+      <Text>Land Reform</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_5_DESCRIPTION" >
+      <Text>+10[icon:YIELD_FOOD] Food in Towns. Doubled in [icon:YIELD_TOWNS]Towns with a Specialization.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_6_NAME" >
+      <Text>Chemical Fertilizer</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_6_DESCRIPTION" >
+      <Text>+3[icon:YIELD_FOOD] Food on [icon:RADIAL_RESOURCES]Factory Resources assigned to Settlements.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_7_NAME" >
+      <Text>Breeding Science</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_7_DESCRIPTION" >
+      <Text>+1[icon:YIELD_FOOD] Food on [icon:YIELD_WAREHOUSE]Warehouse Buildings. This bonus can be chosen by multiple Civilizations.</Text>
+    </Row>
+    
+    <!-- Industrial-->
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_8_NAME" >
+      <Text>Open-hearth steelmaking process</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_8_DESCRIPTION" >
+      <Text>+2 [icon:YIELD_PRODUCTION]Production on Ironworks for each [icon:CITYSTATE]Industrial City-State you are Suzerain of.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_9_NAME" >
+      <Text>Master Craftsmen</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_9_DESCRIPTION" >
+      <Text>+2[icon:YIELD_PRODUCTION] Production on Specialists.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_10_NAME" >
+      <Text>Military Industry</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_10_DESCRIPTION" >
+      <Text>+30%[icon:YIELD_PRODUCTION] Production towards Naval units. +15%[icon:YIELD_PRODUCTION] Production towards Land Military Units.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_11_NAME" >
+      <Text>Technological Exchanges</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_11_DESCRIPTION" >
+      <Text>+20%[icon:YIELD_PRODUCTION] Production towards constructing Ports, Rail Stations and Factories for each [icon:CITYSTATE]Industrial City-State you are Suzerain of.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_12_NAME" >
+      <Text>Rare Earths</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_12_DESCRIPTION" >
+      <Text>Receive the Rare Earths [icon:RADIAL_RESOURCES]Resource in the [icon:NOTIFICATION_SELECT_CAPITAL]Capital. Champagne provides +10%[icon:YIELD_SCIENCE] Science and +10%[icon:YIELD_PRODUCTION] Production.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_13_NAME" >
+      <Text>Infrastructure Maniac</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_13_DESCRIPTION" >
+      <Text>+25%[icon:YIELD_PRODUCTION] Production towards completing [icon:DEFAULT_PROJECT]Projects in [icon:YIELD_CITIES]Cities with a [icon:YIELD_PRODUCTION]Production Building.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_14_NAME" >
+      <Text>Advanced Logistics</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_14_DESCRIPTION" >
+      <Text>+1[icon:YIELD_PRODUCTION] Production on [icon:YIELD_WAREHOUSE]Warehouse Buildings. This bonus can be chosen by multiple Civilizations.</Text>
+    </Row>
+
+    <!-- Happiness-->
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_15_NAME" >
+      <Text>Champagne</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_15_DESCRIPTION" >
+      <Text>Receive the Champagne [icon:RADIAL_RESOURCES]Resource in the [icon:NOTIFICATION_SELECT_CAPITAL]Capital. Champagne provides +10[icon:YIELD_HAPPINESS] Happiness and +10%[icon:YIELD_HAPPINESS] Happiness.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_16_NAME" >
+      <Text>Golden Age</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_16_DESCRIPTION" >
+      <Text>During a Celebration, +2 [icon:YIELD_SCIENCE] Science, [icon:YIELD_CULTURE] Culture and [icon:YIELD_GOLD] Gold in Settlements for each [icon:CITYSTATE]Happiness City-State you are Suzerain of. Doubled in [icon:YIELD_CITIES]Cities.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_17_NAME" >
+      <Text>Urban greening</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_17_DESCRIPTION" >
+      <Text>+3 [icon:YIELD_HAPPINESS]Happiness on City Parks for each [icon:CITYSTATE]Happiness City-State you are Suzerain of.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_18_NAME" >
+      <Text>Family Heirloom</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_18_DESCRIPTION" >
+      <Text>Receive an [icon:NAR_REW_GREATWORK]Artifact. +5[icon:YIELD_HAPPINESS] Happiness on displayed [icon:NAR_REW_GREATWORK]Artifacts.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_19_NAME" >
+      <Text>Modernization</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_19_DESCRIPTION" >
+      <Text>+2 [icon:ATTRIBUTE_WILDCARD] Wildcard Attribute Point.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_20_NAME" >
+      <Text>Rule by Conciliation</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_20_DESCRIPTION" >
+      <Text>Settlements that not found by you +10[icon:YIELD_HAPPINESS] Happiness.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_21_NAME" >
+      <Text>National Defense Reserves</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_MODERN_21_DESCRIPTION" >
+      <Text>+1[icon:YIELD_HAPPINESS] Happiness on [icon:YIELD_WAREHOUSE]Warehouse Buildings. This bonus can be chosen by multiple Civilizations.</Text>
+    </Row>
+
+
+  </EnglishText>
+</Database>

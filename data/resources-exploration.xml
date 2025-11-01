@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<GameModifiers>
+
+		<Row ModifierId="MOD_ML_POTATO_CITY_FLAT_FOOD"/>
+		<Row ModifierId="MOD_ML_POTATO_CITY_FOOD"/>
+
+		<Row ModifierId="MOD_ML_BLACK_PEPPER_CITY_FLAT_HAPPINESS"/>
+		<Row ModifierId="MOD_ML_BLACK_PEPPER_CITY_HAPPINESS"/>
+	
+	</GameModifiers>
+	<TradeYields>
+
+	</TradeYields>
+	<ModifierMetadatas>
+
+		<Row ModifierId="MOD_ML_POTATO_CITY_FLAT_FOOD" FieldName="ResourceType" String="RESOURCE_ML_POTATO"/>
+		<Row ModifierId="MOD_ML_POTATO_CITY_FOOD" FieldName="ResourceType" String="RESOURCE_ML_POTATO"/>
+
+		<Row ModifierId="MOD_ML_BLACK_PEPPER_CITY_FLAT_HAPPINESS" FieldName="ResourceType" String="RESOURCE_ML_BLACK_PEPPER"/>
+		<Row ModifierId="MOD_ML_BLACK_PEPPER_CITY_HAPPINESS" FieldName="ResourceType" String="RESOURCE_ML_BLACK_PEPPER"/>
+
+	</ModifierMetadatas>
+	<Pseudoyields>
+	
+	</Pseudoyields>
+	<ResourceClassApplicableLegacyPaths>
+
+	</ResourceClassApplicableLegacyPaths>
+</Database>

@@ -1,0 +1,239 @@
+<?xml version="1.0" ?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_1_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>良渚</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_1_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>良渚</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_2_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>洛塔</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_2_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>洛塔</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_3_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>摩亨佐-达罗</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_3_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>哈拉帕</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_4_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>毗湿奴城</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_4_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>骠</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_5_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>傅罗</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_5_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>古南越</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_6_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>恰塔尔休于</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_6_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>恰塔尔休于</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_7_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>巴泽雷克</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_7_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>巴泽雷克</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_8_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>巴克特拉</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_8_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>巴克特里亚</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_9_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>格努尔土丘</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_9_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>马尔基亚那</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_10_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>拉里萨</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_10_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>佩拉斯吉</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_11_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>申加维特</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_11_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>库拉阿拉克斯</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_12_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>爱俄亚</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_12_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>科尔奇斯</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_13_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>医巫闾山</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_13_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>东胡</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_14_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>萨尔玛提亚</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_14_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>萨尔玛提亚</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_15_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>阿利卡梅杜</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_15_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>阿利卡梅杜</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_16_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>阿克西肯特</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_16_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>阿克西肯特</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_17_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>哈尔施塔特</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_17_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>哈尔施塔特</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_18_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>色托波利斯</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_18_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>色雷斯</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_19_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>乌加里特</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_19_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>乌加里特</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_20_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>卡特纳</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_20_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>卡特纳</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_21_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>阿卡德</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_21_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>阿卡德</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_22_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>吉罗夫特</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_22_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>吉罗夫特</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_23_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>阿帕沙</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_23_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>阿尔扎瓦</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_24_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>恩科米</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_24_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>阿拉西亚</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_25_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>阿达尼亚</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_25_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>基祖瓦特那</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_26_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>赫卡通皮洛斯</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_26_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>帕提亚</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_27_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>阿扎尼亚</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_27_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>阿扎尼亚</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_28_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>卑阗城</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_28_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>康居</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_29_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>尼普尔</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_29_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>苏美尔</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_30_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>泰尤纳</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_30_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>泰尤纳</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_31_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>奥林匹亚</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_31_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>希腊</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_32_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>纳斯卡</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_32_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>纳斯卡</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_33_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>锡巴里斯</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_33_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>希腊</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_34_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>三星堆</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_34_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>古蜀</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_35_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>乌贾因</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_35_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>乌贾因</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_36_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>哥贝克力石阵</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_36_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>哥贝克力石阵</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_37_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>埃克巴坦那</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_37_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>米底</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_38_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>布色羯逻伐底</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_38_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>犍陀罗</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_39_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>乌尔卡什</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_ANTIQUITY_39_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>胡里安</Text>
+    </Replace>
+  </LocalizedText>
+</Database>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <EnglishText>
+    
+    <!-- resource -->
+    <Row Tag="LOC_EXP_RESOURCE_ML_POTATO_TOOLTIP" >
+      <Text>+6[icon:YIELD_FOOD] Food, +10%[icon:YIELD_FOOD] Food</Text>
+    </Row>
+    <Row Tag="LOC_EXP_RESOURCE_ML_BLACK_PEPPER_TOOLTIP" >
+      <Text>+6[icon:YIELD_HAPPINESS] Happiness, +10%[icon:YIELD_HAPPINESS] Happiness</Text>
+    </Row>
+
+    <!-- unit -->
+
+    
+    <!-- Agricultural -->
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_1_NAME" >
+      <Text>Potato</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_1_DESCRIPTION" >
+      <Text>Receive the Potato [icon:RADIAL_RESOURCES]Resource in the [icon:NOTIFICATION_SELECT_CAPITAL]Capital. Potato provides +6[icon:YIELD_FOOD] Food and +10%[icon:YIELD_FOOD] Food.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_2_NAME" >
+      <Text>Agricultural Alliance</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_2_DESCRIPTION" >
+      <Text>+2 [icon:YIELD_FOOD]Food on Gristmills and Wharfs for each [icon:CITYSTATE]Agricultural City-State you are Suzerain of.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_3_NAME" >
+      <Text>Canal Transportation</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_3_DESCRIPTION" >
+      <Text>+50% Growth Rate in your [icon:NOTIFICATION_SELECT_CAPITAL] Capital. Receive a [icon:YIELD_POPULATION]Population in your [icon:NOTIFICATION_SELECT_CAPITAL] Capital.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_4_NAME" >
+      <Text>Abundance</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_4_DESCRIPTION" >
+      <Text>+1[icon:SETTLEMENT_LIMIT]Settlement Limit.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_5_NAME" >
+      <Text>New World</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_5_DESCRIPTION" >
+      <Text>+15% Growth Rate in Settlements in Distant Lands. Receive a free [icon:UNIT_SETTLER]Settler in your [icon:NOTIFICATION_SELECT_CAPITAL] Capital.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_6_NAME" >
+      <Text>Three Sisters Garden</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_6_DESCRIPTION" >
+      <Text>[icon:RESOURCE_TYPE_DISTANT_TREASURE]Treasure resources +2[icon:YIELD_FOOD] Food.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_7_NAME" >
+      <Text>Ears of Grain Filling a Cart</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_7_DESCRIPTION" >
+      <Text>+1[icon:YIELD_FOOD] Food on [icon:YIELD_WAREHOUSE]Warehouse Buildings. This bonus can be chosen by multiple Civilizations.</Text>
+    </Row>
+    
+    <!-- Industrial-->
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_8_NAME" >
+      <Text>Hiring Labor</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_8_DESCRIPTION" >
+      <Text>+2 [icon:YIELD_PRODUCTION]Production on [icon:YIELD_PRODUCTION]Production Buildings.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_9_NAME" >
+      <Text>Master Craftsmen</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_9_DESCRIPTION" >
+      <Text>+1[icon:YIELD_PRODUCTION] Production on Specialists.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_10_NAME" >
+      <Text>Master Shipbuilder</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_10_DESCRIPTION" >
+      <Text>+30%[icon:YIELD_PRODUCTION] Production towards Naval units.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_11_NAME" >
+      <Text>Protestant Ethic</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_11_DESCRIPTION" >
+      <Text>+2[icon:YIELD_PRODUCTION] Production on displayed [icon:NAR_REW_GREATWORK]Relics. +15%[icon:YIELD_PRODUCTION] Production towards Missionaries.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_12_NAME" >
+      <Text>The Exploitation of the Works of Nature</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_12_DESCRIPTION" >
+      <Text>+1 [icon:YIELD_PRODUCTION] Production to all Unique [icon:CITY_RURAL]Improvements</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_13_NAME" >
+      <Text>Jingdezhen Kiln</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_13_DESCRIPTION" >
+      <Text>+2 [icon:YIELD_PRODUCTION]Production in Settlements for each [icon:CITYSTATE]Industrial City-State you are Suzerain of. Doubled in [icon:YIELD_TOWNS]Towns.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_14_NAME" >
+      <Text>Abundant Grain and Rotting Coins</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_14_DESCRIPTION" >
+      <Text>+1[icon:YIELD_PRODUCTION] Production on [icon:YIELD_WAREHOUSE]Warehouse Buildings. This bonus can be chosen by multiple Civilizations.</Text>
+    </Row>
+
+    <!-- Happiness-->
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_15_NAME" >
+      <Text>Black Pepper</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_15_DESCRIPTION" >
+      <Text>Receive the Black Pepper [icon:RADIAL_RESOURCES]Resource in the [icon:NOTIFICATION_SELECT_CAPITAL]Capital. Black Pepper provides +6[icon:YIELD_HAPPINESS] Happiness and +10%[icon:YIELD_HAPPINESS] Happiness.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_16_NAME" >
+      <Text>Golden Age</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_16_DESCRIPTION" >
+      <Text>During a Celebration, +1 [icon:YIELD_SCIENCE] Science, [icon:YIELD_CULTURE] Culture and [icon:YIELD_GOLD] Gold in Settlements for each [icon:CITYSTATE]Happiness City-State you are Suzerain of. Doubled in [icon:YIELD_CITIES]Cities.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_17_NAME" >
+      <Text>Offer Earnest Prayers</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_17_DESCRIPTION" >
+      <Text>Receive a [icon:NAR_REW_GREATWORK]Relic. +4[icon:YIELD_HAPPINESS] Happiness on displayed [icon:NAR_REW_GREATWORK]Relics.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_18_NAME" >
+      <Text>Peter's Pence</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_18_DESCRIPTION" >
+      <Text>Your Holy City can generate Treasure Convoys worth 2 Treasure Fleet points each.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_19_NAME" >
+      <Text>Venerate Confucianism, Buddhism, and Taoism simultaneously</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_19_DESCRIPTION" >
+      <Text>+2 [icon:YIELD_HAPPINESS]Happiness on Temples for each [icon:CITYSTATE]Happiness City-State you are Suzerain of.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_20_NAME" >
+      <Text>Pioneering Spirit</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_20_DESCRIPTION" >
+      <Text>+5[icon:YIELD_HAPPINESS] Happiness in Settlements in Distant Lands.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_21_NAME" >
+      <Text>Full Granaries</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_21_DESCRIPTION" >
+      <Text>+1[icon:YIELD_HAPPINESS] Happiness on [icon:YIELD_WAREHOUSE]Warehouse Buildings. This bonus can be chosen by multiple Civilizations.</Text>
+    </Row>
+
+
+  </EnglishText>
+</Database>

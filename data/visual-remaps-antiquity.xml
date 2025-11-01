@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Database>
+  <VisualRemaps>
+
+    <Row>
+        <ID>REMAP_MILITIAMAN</ID>
+        <DisplayName>LOC_REMAP_MILITIAMAN</DisplayName>
+        <Kind>UNIT</Kind>
+        <From>UNIT_MILITIAMAN</From>
+        <To>UNIT_WARRIOR</To>
+    </Row>
+ 
+  </VisualRemaps>
+</Database>

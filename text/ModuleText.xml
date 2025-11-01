@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<EnglishText>
+		<Row Tag="LOC_MODULE_ML_CITY_STATES_EXPANDED_NAME">
+			<Text>Maple_Leaves' City-States Expanded</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_ML_CITY_STATES_EXPANDED_DESCRIPTION">
+			<Text>This mod adds three new City-State types: Agricultural, Industrial, and Happiness. Also modifies the city-state/independent page in the Diplomacy Panel to add more information. [n]Compatible with version 1.2.5.</Text>
+		</Row>
+		<Row Tag="LOC_MODULE_ML_CITY_STATES_EXPANDED_AUTHOR">
+			<Text>Maple_Leaves</Text>
+		</Row>
+	</EnglishText>
+
+  <LocalizedText>
+    <Replace Tag="LOC_MODULE_ML_CITY_STATES_EXPANDED_NAME" Language="zh_Hans_CN">
+      <Text>枫叶的城邦类型扩展</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_ML_CITY_STATES_EXPANDED_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>这个mod新增了三种新的城邦类型：农业、工业和幸福。同时也修改了外交面板中的城邦/独立势力页面，增加了更多信息。[n]已经适配1.2.5版本。</Text>
+    </Replace>
+	  <Replace Tag="LOC_MODULE_ML_CITY_STATES_EXPANDED_AUTHOR" Language="zh_Hans_CN">
+      <Text>枫叶(Maple_Leaves)</Text>
+    </Replace>
+
+    <Replace Tag="LOC_MODULE_ML_CITY_STATES_EXPANDED_NAME" Language="zh_Hant_HK">
+      <Text>枫叶的城邦类型扩展</Text>
+    </Replace>
+    <Replace Tag="LOC_MODULE_ML_CITY_STATES_EXPANDED_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>这个mod新增了三种新的城邦类型：农业、工业和幸福。同时也修改了外交面板中的城邦/独立势力页面，增加了更多信息。[n]已经适配1.2.5版本。</Text>
+    </Replace>
+	  <Replace Tag="LOC_MODULE_ML_CITY_STATES_EXPANDED_AUTHOR" Language="zh_Hant_HK">
+      <Text>枫叶(Maple_Leaves)</Text>
+    </Replace>
+  </LocalizedText>
+</Database>

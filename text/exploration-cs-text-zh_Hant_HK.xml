@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    
+    <!-- resource -->
+    <Replace Tag="LOC_EXP_RESOURCE_ML_POTATO_TOOLTIP" Language="zh_Hant_HK">
+      <Text>+6[icon:YIELD_FOOD]食物、+10%[icon:YIELD_FOOD]食物</Text>
+    </Replace>
+    <Replace Tag="LOC_EXP_RESOURCE_ML_BLACK_PEPPER_TOOLTIP" Language="zh_Hant_HK">
+      <Text>+6[icon:YIELD_HAPPINESS]幸福值、+10%[icon:YIELD_HAPPINESS]幸福值</Text>
+    </Replace>
+
+    <!-- unit -->
+
+    
+    <!-- Agricultural -->
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_1_NAME" Language="zh_Hant_HK">
+      <Text>土豆</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_1_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:NOTIFICATION_SELECT_CAPITAL]首都获得土豆[icon:RADIAL_RESOURCES]资源。土豆提供+6[icon:YIELD_FOOD]食物和+10%[icon:YIELD_FOOD]食物。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_2_NAME" Language="zh_Hant_HK">
+      <Text>农业联盟</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_2_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你作为宗主国每有一个[icon:CITYSTATE]下属农业型城邦，磨坊和码头便+2[icon:YIELD_FOOD]食物。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_3_NAME" Language="zh_Hant_HK">
+      <Text>漕运</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_3_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你的[icon:NOTIFICATION_SELECT_CAPITAL]首都+50%发展率，并且获得1人口。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_4_NAME" Language="zh_Hant_HK">
+      <Text>丰饶</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_4_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>+1[icon:SETTLEMENT_LIMIT]定居点上限。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_5_NAME" Language="zh_Hant_HK">
+      <Text>新世界</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_5_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>遥远土地的定居点+15%发展率。在你的[icon:NOTIFICATION_SELECT_CAPITAL]首都中获得一名免费的[icon:UNIT_SETTLER]开拓者。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_6_NAME" Language="zh_Hant_HK">
+      <Text>三姐妹田</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_6_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:RESOURCE_TYPE_DISTANT_TREASURE]宝藏资源+2[icon:YIELD_FOOD]食物。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_7_NAME" Language="zh_Hant_HK">
+      <Text>盈车嘉穗</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_7_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:YIELD_WAREHOUSE]仓库建筑+1[icon:YIELD_FOOD]食物。此加成可由多个文明选择。</Text>
+    </Replace>
+    
+    <!-- Industrial-->
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_8_NAME" Language="zh_Hant_HK">
+      <Text>雇佣劳动力</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_8_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:YIELD_PRODUCTION]生产力建筑+2[icon:YIELD_PRODUCTION]生产力。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_9_NAME" Language="zh_Hant_HK">
+      <Text>能工巧匠</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_9_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>专家+1[icon:YIELD_PRODUCTION]生产力。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_10_NAME" Language="zh_Hant_HK">
+      <Text>造船大师</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_10_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>生产海上单位时+30%[icon:YIELD_PRODUCTION]生产力效用。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_11_NAME" Language="zh_Hant_HK">
+      <Text>新教伦理</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_11_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>展示的[icon:NAR_REW_GREATWORK]遗物+2[icon:YIELD_PRODUCTION]生产力。生产传教士时+15%[icon:YIELD_PRODUCTION]生产力效用。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_12_NAME" Language="zh_Hant_HK">
+      <Text>天工开物</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_12_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>特色[icon:CITY_RURAL]改良设施+1[icon:YIELD_PRODUCTION]生产力。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_13_NAME" Language="zh_Hant_HK">
+      <Text>景德镇窑</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_13_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你作为宗主国每有一个[icon:CITYSTATE]下属工业型城邦，定居点便+2[icon:YIELD_PRODUCTION]生产力。在[icon:YIELD_TOWNS]城镇中加倍。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_14_NAME" Language="zh_Hant_HK">
+      <Text>粟红贯朽</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_14_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:YIELD_WAREHOUSE]仓库建筑+1[icon:YIELD_PRODUCTION]生产力。此加成可由多个文明选择。</Text>
+    </Replace>
+
+    <!-- Happiness-->
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_15_NAME" Language="zh_Hant_HK">
+      <Text>黑胡椒</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_15_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:NOTIFICATION_SELECT_CAPITAL]首都获得黑胡椒[icon:RADIAL_RESOURCES]资源。黑胡椒提供+6[icon:YIELD_HAPPINESS]幸福值和+10%[icon:YIELD_HAPPINESS]幸福值。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_16_NAME" Language="zh_Hant_HK">
+      <Text>黄金时代</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_16_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你作为宗主国每有一个[icon:CITYSTATE]下属幸福型城邦，庆典期间每个定居点便+1[icon:YIELD_SCIENCE]科技值，[icon:YIELD_CULTURE]文化值和[icon:YIELD_GOLD]金币。在[icon:YIELD_CITIES]城市中加倍。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_17_NAME" Language="zh_Hant_HK">
+      <Text>馨香祷祝</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_17_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>获得1件[icon:NAR_REW_GREATWORK]遗物。展示的[icon:NAR_REW_GREATWORK]遗物+4[icon:YIELD_HAPPINESS]幸福值。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_18_NAME" Language="zh_Hant_HK">
+      <Text>彼得便士</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_18_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你的圣城可生成本土宝藏护送队，每只获得2点数。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_19_NAME" Language="zh_Hant_HK">
+      <Text>三教合流</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_19_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你作为宗主国每有一个[icon:CITYSTATE]下属幸福型城邦，寺庙便+2[icon:YIELD_HAPPINESS]幸福值。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_20_NAME" Language="zh_Hant_HK">
+      <Text>开拓精神</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_20_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>遥远土地的定居点+5[icon:YIELD_HAPPINESS]幸福值。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_21_NAME" Language="zh_Hant_HK">
+      <Text>仓廪充实</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_EXPLORATION_21_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:YIELD_WAREHOUSE]仓库建筑+1[icon:YIELD_HAPPINESS]幸福值。此加成可由多个文明选择。</Text>
+    </Replace>
+
+
+  </LocalizedText>
+</Database>

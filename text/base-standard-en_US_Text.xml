@@ -1,0 +1,36 @@
+<Database>
+  <EnglishText>
+    <Row Tag="LOC_AGRICULTURAL_NAME" >
+        <Text>Agricultural</Text>
+      </Row>
+    <Row Tag="LOC_INDUSTRIAL_NAME" >
+        <Text>Industrial</Text>
+    </Row>
+	  <Row Tag="LOC_HAPPINESS_NAME" >
+        <Text>Happiness</Text>
+    </Row>
+
+    <Row Tag="LOC_RESOURCE_ML_MAIZE_NAME" >
+      <Text>Maize (Not Tradeable)</Text>
+    </Row>
+    <Row Tag="LOC_RESOURCE_ML_TYRIAN_PURPLE_NAME" >
+      <Text>Tyrian Purple (Not Tradeable)</Text>
+    </Row>
+    <Row Tag="LOC_RESOURCE_ML_POTATO_NAME" >
+      <Text>Potato (Not Tradeable)</Text>
+    </Row>
+    <Row Tag="LOC_RESOURCE_ML_BLACK_PEPPER_NAME" >
+      <Text>Black Pepper (Not Tradeable)</Text>
+    </Row>
+    <Row Tag="LOC_RESOURCE_ML_HYBRID_RICE_NAME" >
+      <Text>Hybrid Rice (Not Tradeable)</Text>
+    </Row>
+    <Row Tag="LOC_RESOURCE_ML_CHAMPAGNE_NAME" >
+      <Text>Champagne (Not Tradeable)</Text>
+    </Row>
+    <Row Tag="LOC_RESOURCE_ML_RARE_EARTHS_NAME" >
+      <Text>Rare Earths (Not Tradeable)</Text>
+    </Row>
+
+  </EnglishText>
+</Database>

@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    
+    <!-- resource -->
+    <Replace Tag="LOC_ANT_RESOURCE_ML_MAIZE_TOOLTIP" Language="zh_Hant_HK">
+      <Text>+4[icon:YIELD_FOOD]食物、+5%[icon:YIELD_FOOD]食物</Text>
+    </Replace>
+    <Replace Tag="LOC_ANT_RESOURCE_ML_TYRIAN_PURPLE_TOOLTIP" Language="zh_Hant_HK">
+      <Text>+4[icon:YIELD_HAPPINESS]幸福值、+5%[icon:YIELD_HAPPINESS]幸福值</Text>
+    </Replace>
+
+    <!-- unit -->
+    <Replace Tag="LOC_UNIT_MILITIAMAN_NAME" Language="zh_Hant_HK">
+      <Text>民兵</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_MILITIAMAN_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>第1阶城邦特色步兵单位。在乡村地块内作战时+5[icon:NAR_REW_COMBAT]战斗力。</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_MILITIAMAN_CHAPTER_HISTORY_PARA_1" Language="zh_Hant_HK">
+      <Text>“民兵”作为一种非职业性武装力量，不仅存在于中国古代历史，如唐朝的府兵，也存在于罗马、希腊等国家，如罗马军团和重装步兵。其核心在于农民身份和士兵身份的相互转换。然而，当土地兼并日益严重，征召民兵就变得难以为继。职业军队和常备军的崛起，更是基本上取代了民兵的生态位。</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_PAGE_UNIT_MILITIAMAN_CHAPTER_HISTORY_PARA_2" Language="zh_Hant_HK">
+      <Text>中世纪以后，民兵仍然存在。在意大利等地的自由城市，市民往往会自发组织起武装力量，保卫自己的城市。</Text>
+    </Replace>
+    <Replace Tag="LOC_ABILITY_MILITIAMAN_PREVIEW" Language="zh_Hant_HK">
+      <Text>+{1_Amount}，来自在乡村地块内作战（{LOC_UNIT_MILITIAMAN_NAME}）</Text>
+    </Replace>
+
+    <!-- Remap -->
+    <Replace Tag="LOC_REMAP_MILITIAMAN" Language="zh_Hant_HK">
+      <Text>民兵使用战士的模型</Text>
+    </Replace>
+    
+    <!-- Agricultural -->
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_1_NAME" Language="zh_Hant_HK">
+      <Text>玉米</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_1_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:NOTIFICATION_SELECT_CAPITAL]首都获得玉米[icon:RADIAL_RESOURCES]资源。玉米提供+4[icon:YIELD_FOOD]食物和+5%[icon:YIELD_FOOD]食物。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_2_NAME" Language="zh_Hant_HK">
+      <Text>罗马浴场</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_2_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你作为宗主国每有一个[icon:CITYSTATE]下属农业型城邦，浴场便+2[icon:YIELD_FOOD]食物。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_3_NAME" Language="zh_Hant_HK">
+      <Text>香料商人</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_3_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>花园和浴场提供+1[icon:RADIAL_RESOURCES]资源容量。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_4_NAME" Language="zh_Hant_HK">
+      <Text>丰饶</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_4_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>+1[icon:SETTLEMENT_LIMIT]定居点上限。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_5_NAME" Language="zh_Hant_HK">
+      <Text>村庄护卫队</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_5_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>允许训练陆地单位民兵。在乡村地块内作战时+5[icon:NAR_REW_COMBAT]战斗力。驻扎在你拥有的定居点中时，该定居点+3[icon:YIELD_FOOD]食物。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_6_NAME" Language="zh_Hant_HK">
+      <Text>繁荣</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_6_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>农场、种植园、牧场和渔船+1[icon:YIELD_FOOD]食物。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_7_NAME" Language="zh_Hant_HK">
+      <Text>盈车嘉穗</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_7_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:YIELD_WAREHOUSE]仓库建筑+1[icon:YIELD_FOOD]食物。此加成可由多个文明选择。</Text>
+    </Replace>
+    
+    <!-- Industrial-->
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_8_NAME" Language="zh_Hant_HK">
+      <Text>雇佣劳动力</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_8_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:YIELD_PRODUCTION]生产力建筑+2[icon:YIELD_PRODUCTION]生产力。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_9_NAME" Language="zh_Hant_HK">
+      <Text>花楼机</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_9_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你作为宗主国每有一个[icon:CITYSTATE]下属工业型城邦，定居点便+1[icon:YIELD_PRODUCTION]生产力。在[icon:YIELD_TOWNS]城镇中加倍。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_10_NAME" Language="zh_Hant_HK">
+      <Text>熟练劳动力</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_10_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>生产平民和支援单位时+30%[icon:YIELD_PRODUCTION]生产力效用。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_11_NAME" Language="zh_Hant_HK">
+      <Text>手工业经验</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_11_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>展示的[icon:NAR_REW_GREATWORK]抄本+2[icon:YIELD_PRODUCTION]生产力。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_12_NAME" Language="zh_Hant_HK">
+      <Text>矿业工会</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_12_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>矿井、采石场和粘土场+1[icon:YIELD_PRODUCTION]生产力。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_13_NAME" Language="zh_Hant_HK">
+      <Text>优质木材</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_13_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>伐木场和营地+1[icon:YIELD_PRODUCTION]生产力。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_14_NAME" Language="zh_Hant_HK">
+      <Text>粟红贯朽</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_14_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:YIELD_WAREHOUSE]仓库建筑+1[icon:YIELD_PRODUCTION]生产力。此加成可由多个文明选择。</Text>
+    </Replace>
+
+    <!-- Happiness-->
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_15_NAME" Language="zh_Hant_HK">
+      <Text>骨螺紫</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_15_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:NOTIFICATION_SELECT_CAPITAL]首都获得骨螺紫[icon:RADIAL_RESOURCES]资源。骨螺紫提供+4[icon:YIELD_HAPPINESS]幸福值和+5%[icon:YIELD_HAPPINESS]幸福值。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_16_NAME" Language="zh_Hant_HK">
+      <Text>面包与马戏</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_16_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>庆典持续时间+50%。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_17_NAME" Language="zh_Hant_HK">
+      <Text>精神食粮</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_17_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>展示的[icon:NAR_REW_GREATWORK]抄本+3[icon:YIELD_HAPPINESS]幸福值。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_18_NAME" Language="zh_Hant_HK">
+      <Text>优待人才</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_18_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>维护专家时+100%[icon:YIELD_HAPPINESS]幸福值效用。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_19_NAME" Language="zh_Hant_HK">
+      <Text>罗马和平</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_19_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你作为宗主国每有一个[icon:CITYSTATE]下属型幸福城邦，祭坛便+2[icon:YIELD_HAPPINESS]幸福值。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_20_NAME" Language="zh_Hant_HK">
+      <Text>居鲁士圆柱</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_20_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>并非你建立的定居点+5[icon:YIELD_HAPPINESS]幸福值。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_21_NAME" Language="zh_Hant_HK">
+      <Text>仓廪充实</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_21_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:YIELD_WAREHOUSE]仓库建筑+1[icon:YIELD_HAPPINESS]幸福值。此加成可由多个文明选择。</Text>
+    </Replace>
+
+
+  </LocalizedText>
+</Database>

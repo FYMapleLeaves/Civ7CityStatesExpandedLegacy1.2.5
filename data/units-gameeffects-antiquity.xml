@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameEffects xmlns="GameEffects">
+
+
+	<Modifier id="MILITIAMAN_MOD_RURAL_COMBAT_STRENGTH_ABILITY" collection="COLLECTION_OWNER" effect="EFFECT_UNIT_ADJUST_ABILITY">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLOT_DISTRICT_CLASS">
+				<Argument name="DistrictClass">RURAL</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="AbilityType">ABILITY_MILITIAMAN_STRENGTH</Argument>
+	</Modifier>
+
+    <Modifier id="MILITIAMAN_MOD_RURAL_COMBAT_STRENGTH" collection="COLLECTION_UNIT_COMBAT" effect="EFFECT_ADJUST_UNIT_STRENGTH_MODIFIER">
+		<Argument name="Amount">5</Argument>
+		<String context="Preview">LOC_ABILITY_MILITIAMAN_PREVIEW</String>
+	</Modifier>
+
+	
+</GameEffects>

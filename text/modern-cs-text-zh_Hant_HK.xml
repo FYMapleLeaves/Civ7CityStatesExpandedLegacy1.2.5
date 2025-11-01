@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <LocalizedText>
+    
+    <!-- resource -->
+    <Replace Tag="LOC_MOD_RESOURCE_ML_HYBRID_RICE_TOOLTIP" Language="zh_Hant_HK">
+      <Text>+10[icon:YIELD_FOOD]食物、+10%[icon:YIELD_FOOD]食物</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_RESOURCE_ML_CHAMPAGNE_TOOLTIP" Language="zh_Hant_HK">
+      <Text>+10[icon:YIELD_HAPPINESS]幸福值、+10%[icon:YIELD_HAPPINESS]幸福值</Text>
+    </Replace>
+    <Replace Tag="LOC_MOD_RESOURCE_ML_RARE_EARTHS_TOOLTIP" Language="zh_Hant_HK">
+      <Text>+10%[icon:YIELD_SCIENCE]科技值、+10%[icon:YIELD_PRODUCTION]生产力</Text>
+    </Replace>
+
+    <!-- unit -->
+
+    
+    <!-- Agricultural -->
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_1_NAME" Language="zh_Hant_HK">
+      <Text>杂交水稻</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_1_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:NOTIFICATION_SELECT_CAPITAL]首都获得杂交水稻[icon:RADIAL_RESOURCES]资源。杂交水稻提供+10[icon:YIELD_FOOD]食物和+10%[icon:YIELD_FOOD]食物。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_2_NAME" Language="zh_Hant_HK">
+      <Text>农产品市场</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_2_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你作为宗主国每有一个[icon:CITYSTATE]下属农业型城邦，杂货店便+3[icon:YIELD_FOOD]食物。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_3_NAME" Language="zh_Hant_HK">
+      <Text>极化发展</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_3_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你的[icon:NOTIFICATION_SELECT_CAPITAL]首都+50%发展率，并且获得1人口。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_4_NAME" Language="zh_Hant_HK">
+      <Text>丰饶</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_4_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>+1[icon:SETTLEMENT_LIMIT]定居点上限。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_5_NAME" Language="zh_Hant_HK">
+      <Text>土地改革</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_5_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:YIELD_TOWNS]城镇+10[icon:YIELD_FOOD]食物，若为拥有专业化的[icon:YIELD_TOWNS]城镇则加倍。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_6_NAME" Language="zh_Hant_HK">
+      <Text>化肥</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_6_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>分配给定居点的[icon:RADIAL_RESOURCES]工厂资源+3[icon:YIELD_FOOD]食物。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_7_NAME" Language="zh_Hant_HK">
+      <Text>育种学</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_7_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:YIELD_WAREHOUSE]仓库建筑+1[icon:YIELD_FOOD]食物。此加成可由多个文明选择。</Text>
+    </Replace>
+    
+    <!-- Industrial-->
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_8_NAME" Language="zh_Hant_HK">
+      <Text>平炉炼钢法</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_8_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你作为宗主国每有一个[icon:CITYSTATE]下属工业型城邦，炼铁厂便+2[icon:YIELD_PRODUCTION]生产力。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_9_NAME" Language="zh_Hant_HK">
+      <Text>能工巧匠</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_9_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>专家+2[icon:YIELD_PRODUCTION]生产力。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_10_NAME" Language="zh_Hant_HK">
+      <Text>军事工业</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_10_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>生产海上单位时+30%[icon:YIELD_PRODUCTION]生产力效用。生产陆地军事单位时+15%[icon:YIELD_PRODUCTION]生产力效用。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_11_NAME" Language="zh_Hant_HK">
+      <Text>技术交流</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_11_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你作为宗主国每有一个[icon:CITYSTATE]下属工业型城邦，建造港口、火车站和工厂时便+20%[icon:YIELD_PRODUCTION]生产力效用。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_12_NAME" Language="zh_Hant_HK">
+      <Text>稀土</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_12_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:NOTIFICATION_SELECT_CAPITAL]首都获得稀土[icon:RADIAL_RESOURCES]资源。稀土提供+10%[icon:YIELD_SCIENCE]科技值和+10%[icon:YIELD_PRODUCTION]生产力。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_13_NAME" Language="zh_Hant_HK">
+      <Text>基建狂魔</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_13_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>在拥有[icon:YIELD_PRODUCTION]生产力建筑的[icon:YIELD_CITIES]城市中完成[icon:DEFAULT_PROJECT]项目时+25%[icon:YIELD_PRODUCTION]生产力效用。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_14_NAME" Language="zh_Hant_HK">
+      <Text>先进物流</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_14_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:YIELD_WAREHOUSE]仓库建筑+1[icon:YIELD_PRODUCTION]生产力。此加成可由多个文明选择。</Text>
+    </Replace>
+
+    <!-- Happiness-->
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_15_NAME" Language="zh_Hant_HK">
+      <Text>香槟</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_15_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:NOTIFICATION_SELECT_CAPITAL]首都获得香槟[icon:RADIAL_RESOURCES]资源。香槟提供+10[icon:YIELD_HAPPINESS]幸福值和+10%[icon:YIELD_HAPPINESS]幸福值。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_16_NAME" Language="zh_Hant_HK">
+      <Text>黄金时代</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_16_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你作为宗主国每有一个[icon:CITYSTATE]下属幸福型城邦，庆典期间每个定居点便+2[icon:YIELD_SCIENCE]科技值，[icon:YIELD_CULTURE]文化值和[icon:YIELD_GOLD]金币。在[icon:YIELD_CITIES]城市中加倍。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_17_NAME" Language="zh_Hant_HK">
+      <Text>城市绿化</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_17_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>你作为宗主国每有一个[icon:CITYSTATE]下属幸福型城邦，市立公园便+3[icon:YIELD_HAPPINESS]幸福值。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_18_NAME" Language="zh_Hant_HK">
+      <Text>家族秘藏</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_18_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>获得1件[icon:NAR_REW_GREATWORK]文物。展示的[icon:NAR_REW_GREATWORK]文物+5[icon:YIELD_HAPPINESS]幸福值。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_19_NAME" Language="zh_Hant_HK">
+      <Text>近代化</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_19_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>获得2[icon:ATTRIBUTE_WILDCARD]通用属性点。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_20_NAME" Language="zh_Hant_HK">
+      <Text>怀柔统治</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_20_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>并非你建立的定居点+10[icon:YIELD_HAPPINESS]幸福值。</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_21_NAME" Language="zh_Hant_HK">
+      <Text>国防储备</Text>
+    </Replace>
+    <Replace Tag="LOC_CITY_STATE_BONUS_ML_MODERN_21_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[icon:YIELD_WAREHOUSE]仓库建筑+1[icon:YIELD_HAPPINESS]幸福值。此加成可由多个文明选择。</Text>
+    </Replace>
+
+
+  </LocalizedText>
+</Database>

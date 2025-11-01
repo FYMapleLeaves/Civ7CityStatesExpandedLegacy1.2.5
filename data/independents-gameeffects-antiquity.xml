@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameEffects xmlns="GameEffects">
+
+	<!-- Agricultural Suzerain Bonuses-->
+	<Modifier id="MOD_ML_ANT_CS_ADD_MAIZE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_ADD_MAIZE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_ADD_MAIZE" collection="COLLECTION_PLAYER_CAPITAL_CITY" effect="EFFECT_CITY_ADD_RESOURCE_TO_PLOT" permanent="true">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_1</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="ResourceType">RESOURCE_ML_MAIZE</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_BATH_FOOD_PER_TYPE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_BATH_FOOD_PER_TYPE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_BATH_FOOD_PER_TYPE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_CONSTRUCTIBLE_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_2</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="CityStateType">AGRICULTURAL</Argument>
+		<Argument name="YieldType">YIELD_FOOD</Argument>
+		<Argument name="ConstructibleType">BUILDING_BATH</Argument>
+		<Argument name="Amount">2</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_GARDEN_RESOURCE_CAP" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_GARDEN_RESOURCE_CAP</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_GARDEN_RESOURCE_CAP" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_RESOURCE_CAP">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_3</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_CITY_HAS_BUILDING">
+				<Argument name="BuildingType">BUILDING_GARDEN</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Amount">1</Argument>
+	</Modifier>
+	<Modifier id="MOD_ML_ANT_CS_BATH_RESOURCE_CAP" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_BATH_RESOURCE_CAP</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_BATH_RESOURCE_CAP" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_RESOURCE_CAP">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_3</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_CITY_HAS_BUILDING">
+				<Argument name="BuildingType">BUILDING_BATH</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Amount">1</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_AGRICULTURAL_SETTLEMENT_LIMIT" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_AGRICULTURAL_SETTLEMENT_LIMIT</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_AGRICULTURAL_SETTLEMENT_LIMIT" collection="COLLECTION_OWNER" effect="EFFECT_PLAYER_ADJUST_SETTLEMENT_CAP">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_4</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Amount">1</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_ANTIQUITY_4_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_MILITIAMAN" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_MILITIAMAN</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_MILITIAMAN" collection="COLLECTION_OWNER" effect="EFFECT_ADJUST_PLAYER_VALID_UNIT_BUILD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_5</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="UnitType">UNIT_MILITIAMAN</Argument>
+	</Modifier>
+	<Modifier id="MOD_ML_ANT_CS_MILITIAMAN_GENERATE_FOOD" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_MILITIAMAN_GENERATE_FOOD</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_MILITIAMAN_GENERATE_FOOD" collection="COLLECTION_PLAYER_UNITS" effect="EFFECT_UNIT_ADJUST_PLAYER_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_5</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_UNIT_TAG_MATCHES">
+				<Argument name="Tag">UNIT_CLASS_MILITIAMAN</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_UNIT_ON_DISTRICT">
+				<Argument name="Friendly">true</Argument>
+				<Argument name="DistrictType">DISTRICT_CITY_CENTER, DISTRICT_URBAN</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_FOOD</Argument>
+		<Argument name="Amount">3</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_AGRICULTURAL_PLOT_FOOD" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_AGRICULTURAL_PLOT_FOOD</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_AGRICULTURAL_PLOT_FOOD" collection="COLLECTION_OWNER" effect="EFFECT_ATTACH_MODIFIERS">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_6</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="ModifierId">ATTACH_ATTACH_MOD_ML_ANT_CS_AGRICULTURAL_PLOT_FOOD</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_ATTACH_MOD_ML_ANT_CS_AGRICULTURAL_PLOT_FOOD" collection="COLLECTION_PLAYER_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
+		<SubjectRequirements type="REQUIREMENTSET_TEST_ANY">
+			<Requirement type="REQUIREMENT_PLOT_HAS_CONSTRUCTIBLE">
+				<Argument name="ConstructibleType">IMPROVEMENT_FARM</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_PLOT_HAS_CONSTRUCTIBLE">
+				<Argument name="ConstructibleType">IMPROVEMENT_PLANTATION</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_PLOT_HAS_CONSTRUCTIBLE">
+				<Argument name="ConstructibleType">IMPROVEMENT_PASTURE</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_PLOT_HAS_CONSTRUCTIBLE">
+				<Argument name="ConstructibleType">IMPROVEMENT_FISHING_BOAT</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_PLOT_HAS_CONSTRUCTIBLE">
+				<Argument name="ConstructibleType">IMPROVEMENT_FISHING_BOAT_RESOURCE</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_FOOD</Argument>
+		<Argument name="Amount">1</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_AGRICULTURAL_FOOD_ON_WAREHOUSE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_AGRICULTURAL_FOOD_ON_WAREHOUSE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_AGRICULTURAL_FOOD_ON_WAREHOUSE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_CONSTRUCTIBLE_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_7</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Tag">WAREHOUSE</Argument>
+		<Argument name="YieldType">YIELD_FOOD</Argument>
+		<Argument name="Amount">1</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_ANTIQUITY_7_DESCRIPTION</String>
+	</Modifier>
+	
+	<!-- Industrial Suzerain Bonuses--> 
+	<Modifier id="MOD_ML_ANT_CS_PRODUCTION_ON_PRODUCTION_BUILDINGS" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_PRODUCTION_ON_PRODUCTION_BUILDINGS</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_PRODUCTION_ON_PRODUCTION_BUILDINGS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_CONSTRUCTIBLE_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_8</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Tag">PRODUCTION</Argument>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">2</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_INDUSTRIAL_SETTLEMENT_PRODUCTION_PER_INDUSTRIAL_CITY" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_SETTLEMENT_PRODUCTION_PER_INDUSTRIAL_CITY</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_SETTLEMENT_PRODUCTION_PER_INDUSTRIAL_CITY" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_9</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_CITY_IS_CITY"/>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="CityStateType">INDUSTRIAL</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_ANTIQUITY_9_DESCRIPTION</String>
+	</Modifier>
+	<Modifier id="MOD_ML_ANT_CS_INDUSTRIAL_SETTLEMENT_PRODUCTION_PER_INDUSTRIAL_TOWN" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_SETTLEMENT_PRODUCTION_PER_INDUSTRIAL_TOWN</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_SETTLEMENT_PRODUCTION_PER_INDUSTRIAL_TOWN" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_9</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_CITY_IS_TOWN"/>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">2</Argument>
+		<Argument name="CityStateType">INDUSTRIAL</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_ANTIQUITY_9_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_INDUSTRIAL_CIVILIAN_PRODUCTION" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_CIVILIAN_PRODUCTION</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_CIVILIAN_PRODUCTION" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_UNIT_PRODUCTION">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_10</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="UnitCoreClass">CORE_CLASS_CIVILIAN</Argument>
+		<Argument name="Percent">30</Argument>
+	</Modifier>
+	<Modifier id="MOD_ML_ANT_CS_INDUSTRIAL_SUPPORT_PRODUCTION" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_SUPPORT_PRODUCTION</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_SUPPORT_PRODUCTION" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_UNIT_PRODUCTION">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_10</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="UnitCoreClass">CORE_CLASS_SUPPORT</Argument>
+		<Argument name="Percent">30</Argument>
+	</Modifier>
+	<Modifier id="MOD_ML_ANT_CS_INDUSTRIAL_RECON_PRODUCTION" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_RECON_PRODUCTION</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_RECON_PRODUCTION" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_UNIT_PRODUCTION">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_10</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="UnitCoreClass">CORE_CLASS_RECON</Argument>
+		<Argument name="Percent">30</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_INDUSTRIAL_PRODUCTION_ON_GREAT_WORKS" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_PRODUCTION_ON_GREAT_WORKS</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_PRODUCTION_ON_GREAT_WORKS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_GREAT_WORK">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_11</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">2</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_ANTIQUITY_11_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_INDUSTRIAL_PLOT_PRODUCTION_1" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_PLOT_PRODUCTION_1</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_PLOT_PRODUCTION_1" collection="COLLECTION_OWNER" effect="EFFECT_ATTACH_MODIFIERS">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_12</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="ModifierId">ATTACH_ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_PLOT_PRODUCTION_1</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_PLOT_PRODUCTION_1" collection="COLLECTION_PLAYER_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
+		<SubjectRequirements type="REQUIREMENTSET_TEST_ANY">
+			<Requirement type="REQUIREMENT_PLOT_HAS_CONSTRUCTIBLE">
+				<Argument name="ConstructibleType">IMPROVEMENT_MINE</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_PLOT_HAS_CONSTRUCTIBLE">
+				<Argument name="ConstructibleType">IMPROVEMENT_MINE_RESOURCE</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_PLOT_HAS_CONSTRUCTIBLE">
+				<Argument name="ConstructibleType">IMPROVEMENT_CLAY_PIT</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_PLOT_HAS_CONSTRUCTIBLE">
+				<Argument name="ConstructibleType">IMPROVEMENT_QUARRY</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">1</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_INDUSTRIAL_PLOT_PRODUCTION_2" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_PLOT_PRODUCTION_2</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_PLOT_PRODUCTION_2" collection="COLLECTION_OWNER" effect="EFFECT_ATTACH_MODIFIERS">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_13</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="ModifierId">ATTACH_ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_PLOT_PRODUCTION_2</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_PLOT_PRODUCTION_2" collection="COLLECTION_PLAYER_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
+		<SubjectRequirements type="REQUIREMENTSET_TEST_ANY">
+			<Requirement type="REQUIREMENT_PLOT_HAS_CONSTRUCTIBLE">
+				<Argument name="ConstructibleType">IMPROVEMENT_WOODCUTTER</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_PLOT_HAS_CONSTRUCTIBLE">
+				<Argument name="ConstructibleType">IMPROVEMENT_WOODCUTTER_RESOURCE</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_PLOT_HAS_CONSTRUCTIBLE">
+				<Argument name="ConstructibleType">IMPROVEMENT_CAMP</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">1</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_INDUSTRIAL_PRODUCTION_ON_WAREHOUSE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_PRODUCTION_ON_WAREHOUSE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_INDUSTRIAL_PRODUCTION_ON_WAREHOUSE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_CONSTRUCTIBLE_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_14</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Tag">WAREHOUSE</Argument>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">1</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_ANTIQUITY_14_DESCRIPTION</String>
+	</Modifier>
+
+	<!-- Happiness Suzerain Bonuses--> 
+	<Modifier id="MOD_ML_ANT_CS_ADD_TYRIAN_PURPLE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_ADD_TYRIAN_PURPLE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_ADD_TYRIAN_PURPLE" collection="COLLECTION_PLAYER_CAPITAL_CITY" effect="EFFECT_CITY_ADD_RESOURCE_TO_PLOT" permanent="true">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_15</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="ResourceType">RESOURCE_ML_TYRIAN_PURPLE</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_GOLDEN_AGE_DURATION" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_GOLDEN_AGE_DURATION</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_GOLDEN_AGE_DURATION" collection="COLLECTION_OWNER" effect="EFFECT_PLAYER_ADJUST_GOLDEN_AGE_DURATION">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_16</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Percent">50</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_ANTIQUITY_16_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_HAPPINESS_HAPPINESS_ON_GREAT_WORKS" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_HAPPINESS_HAPPINESS_ON_GREAT_WORKS</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_HAPPINESS_HAPPINESS_ON_GREAT_WORKS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_GREAT_WORK">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_17</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
+		<Argument name="Amount">3</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_ANTIQUITY_17_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_HAPPINESS_SPECIALIST_HAPPINESS_MAINTENANCE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_HAPPINESS_SPECIALIST_HAPPINESS_MAINTENANCE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_HAPPINESS_SPECIALIST_HAPPINESS_MAINTENANCE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_WORKER_MAINTENANCE_EFFICIENCY">
+        <SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_18</Argument>
+			</Requirement>
+		</SubjectRequirements>    
+		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
+		<Argument name="Percent">100</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_ANTIQUITY_18_DESCRIPTION</String>
+    </Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_ALTAR_HAPPINESS_PER_TYPE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_ALTAR_HAPPINESS_PER_TYPE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_ALTAR_HAPPINESS_PER_TYPE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_CONSTRUCTIBLE_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_19</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="CityStateType">HAPPINESS</Argument>
+		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
+		<Argument name="ConstructibleType">BUILDING_ALTAR</Argument>
+		<Argument name="Amount">2</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_NOT_CITY_ORIGINAL_OWNER_HAPPINESS" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_NOT_CITY_ORIGINAL_OWNER_HAPPINESS</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_NOT_CITY_ORIGINAL_OWNER_HAPPINESS" collection="COLLECTION_OWNER" effect="EFFECT_ATTACH_MODIFIERS">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_20</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="ModifierId">ATTACH_ATTACH_MOD_ML_ANT_CS_NOT_CITY_ORIGINAL_OWNER_HAPPINESS</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_ATTACH_MOD_ML_ANT_CS_NOT_CITY_ORIGINAL_OWNER_HAPPINESS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">
+		<SubjectRequirements>
+			<Requirement inverse="true" type="REQUIREMENT_CITY_IS_ORIGINAL_OWNER"/>
+		</SubjectRequirements>
+		<Argument name="Amount">5</Argument>
+		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_ANTIQUITY_20_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_ANT_CS_HAPPINESS_HAPPINESS_ON_WAREHOUSE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_ANT_CS_HAPPINESS_HAPPINESS_ON_WAREHOUSE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_ANT_CS_HAPPINESS_HAPPINESS_ON_WAREHOUSE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_CONSTRUCTIBLE_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_ANTIQUITY_21</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Tag">WAREHOUSE</Argument>
+		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
+		<Argument name="Amount">1</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_ANTIQUITY_21_DESCRIPTION</String>
+	</Modifier>
+
+</GameEffects>

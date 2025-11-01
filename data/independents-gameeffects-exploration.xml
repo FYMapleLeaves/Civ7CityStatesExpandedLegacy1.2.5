@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameEffects xmlns="GameEffects">
+
+	<!-- Agricultural Suzerain Bonuses-->
+	<Modifier id="MOD_ML_EXP_CS_ADD_POTATO" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_ADD_POTATO</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_ADD_POTATO" collection="COLLECTION_PLAYER_CAPITAL_CITY" effect="EFFECT_CITY_ADD_RESOURCE_TO_PLOT" permanent="true">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_1</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="ResourceType">RESOURCE_ML_POTATO</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_GRISTMILL_FOOD_PER_TYPE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_GRISTMILL_FOOD_PER_TYPE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_GRISTMILL_FOOD_PER_TYPE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_CONSTRUCTIBLE_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_2</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="CityStateType">AGRICULTURAL</Argument>
+		<Argument name="YieldType">YIELD_FOOD</Argument>
+		<Argument name="ConstructibleType">BUILDING_GRISTMILL</Argument>
+		<Argument name="Amount">2</Argument>
+	</Modifier>
+	<Modifier id="MOD_ML_EXP_CS_WHARF_FOOD_PER_TYPE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_WHARF_FOOD_PER_TYPE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_WHARF_FOOD_PER_TYPE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_CONSTRUCTIBLE_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_2</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="CityStateType">AGRICULTURAL</Argument>
+		<Argument name="YieldType">YIELD_FOOD</Argument>
+		<Argument name="ConstructibleType">BUILDING_WHARF</Argument>
+		<Argument name="Amount">2</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_CAPITAL_GROWTH_RATE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_CAPITAL_GROWTH_RATE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_CAPITAL_GROWTH_RATE" collection="COLLECTION_PLAYER_CAPITAL_CITY" effect="EFFECT_CITY_ADJUST_GROWTH">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_3</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Percent">50</Argument>
+	</Modifier>
+	<Modifier id="MOD_ML_EXP_CS_CAPITAL_POPULATION_IMMEDIATE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_CAPITAL_POPULATION_IMMEDIATE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_CAPITAL_POPULATION_IMMEDIATE" collection="COLLECTION_PLAYER_CAPITAL_CITY" effect="EFFECT_CITY_ADJUST_POPULATION" permanent="true">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_3</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Amount">1</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_AGRICULTURAL_SETTLEMENT_LIMIT" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_AGRICULTURAL_SETTLEMENT_LIMIT</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_AGRICULTURAL_SETTLEMENT_LIMIT" collection="COLLECTION_OWNER" effect="EFFECT_PLAYER_ADJUST_SETTLEMENT_CAP">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_4</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Amount">1</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_4_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_DISTANT_LANDS_GROWTH_RATE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_DISTANT_LANDS_GROWTH_RATE</Argument>
+	</Modifier>
+    <Modifier id="ATTACH_MOD_ML_EXP_CS_DISTANT_LANDS_GROWTH_RATE" collection="COLLECTION_OWNER" effect="EFFECT_ATTACH_MODIFIERS">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_5</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="ModifierId">ATTACH_ATTACH_MOD_ML_EXP_CS_DISTANT_LANDS_GROWTH_RATE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_ATTACH_MOD_ML_EXP_CS_DISTANT_LANDS_GROWTH_RATE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_GROWTH">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_CITY_IS_DISTANT_LANDS"/>
+		</SubjectRequirements>
+		<Argument name="Percent">15</Argument>
+	</Modifier>
+	<Modifier id="MOD_ML_EXP_CS_CAPITAL_SETTLER" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_CAPITAL_SETTLER</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_CAPITAL_SETTLER" collection="COLLECTION_PLAYER_CAPITAL_CITY" effect="EFFECT_CITY_GRANT_UNIT">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_5</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="UnitType">UNIT_SETTLER</Argument>
+        <Argument name="Amount">1</Argument>
+    </Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_AGRICULTURAL_TREASURE_RESOURCE_FOOD" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_AGRICULTURAL_TREASURE_RESOURCE_FOOD</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_AGRICULTURAL_TREASURE_RESOURCE_FOOD" collection="COLLECTION_OWNER" effect="EFFECT_ATTACH_MODIFIERS">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_6</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="ModifierId">ATTACH_ATTACH_MOD_ML_EXP_CS_AGRICULTURAL_TREASURE_RESOURCE_FOOD</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_ATTACH_MOD_ML_EXP_CS_AGRICULTURAL_TREASURE_RESOURCE_FOOD" collection="COLLECTION_PLAYER_PLOT_YIELDS" effect="EFFECT_PLOT_ADJUST_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLOT_RESOURCE_CLASS_TYPE_MATCHES">
+				<Argument name="ResourceClass">RESOURCECLASS_TREASURE</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_FOOD</Argument>
+		<Argument name="Amount">2</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_6_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_AGRICULTURAL_FOOD_ON_WAREHOUSE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_AGRICULTURAL_FOOD_ON_WAREHOUSE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_AGRICULTURAL_FOOD_ON_WAREHOUSE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_CONSTRUCTIBLE_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_7</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Tag">WAREHOUSE</Argument>
+		<Argument name="YieldType">YIELD_FOOD</Argument>
+		<Argument name="Amount">1</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_7_DESCRIPTION</String>
+	</Modifier>
+	
+	<!-- Industrial Suzerain Bonuses--> 
+	<Modifier id="MOD_ML_EXP_CS_PRODUCTION_ON_PRODUCTION_BUILDINGS" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_PRODUCTION_ON_PRODUCTION_BUILDINGS</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_PRODUCTION_ON_PRODUCTION_BUILDINGS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_CONSTRUCTIBLE_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_8</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Tag">PRODUCTION</Argument>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">2</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_INDUSTRIAL_PRODUCTION_ON_SPECIALISTS" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_PRODUCTION_ON_SPECIALISTS</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_PRODUCTION_ON_SPECIALISTS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_WORKER_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_9</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">1</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_9_DESCRIPTION</String>
+	</Modifier>
+
+    <Modifier id="MOD_ML_EXP_CS_INDUSTRIAL_SEA_UNIT_RATE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_SEA_UNIT_RATE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_SEA_UNIT_RATE" collection="COLLECTION_OWNER" effect="EFFECT_CITY_ADJUST_UNIT_PRODUCTION">
+        <SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_10</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Apply">Rate</Argument>
+		<Argument name="Percent">30</Argument>
+		<Argument name="UnitClass">UNIT_CLASS_NAVAL</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_10_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_INDUSTRIAL_PRODUCTION_ON_GREAT_WORKS" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_PRODUCTION_ON_GREAT_WORKS</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_PRODUCTION_ON_GREAT_WORKS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_GREAT_WORK">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_11</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">2</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_11_DESCRIPTION</String>
+	</Modifier>
+	<Modifier id="MOD_ML_EXP_CS_INDUSTRIAL_RELIGIOUS_UNITS_PRODUCTION" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_RELIGIOUS_UNITS_PRODUCTION</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_RELIGIOUS_UNITS_PRODUCTION" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_UNIT_PRODUCTION">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_11</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Apply">Rate</Argument>
+		<Argument name="Percent">15</Argument>
+		<Argument name="UnitClass">UNIT_CLASS_RELIGIOUS</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_INDUSTRIAL_UNIQUE_IMPROVEMENT_PRODUCTION" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_UNIQUE_IMPROVEMENT_PRODUCTION</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_UNIQUE_IMPROVEMENT_PRODUCTION" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_CONSTRUCTIBLE_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_12</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Tag">UNIQUE_IMPROVEMENT</Argument>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">1</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_12_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_INDUSTRIAL_SETTLEMENT_PRODUCTION_PER_INDUSTRIAL_CITY" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_SETTLEMENT_PRODUCTION_PER_INDUSTRIAL_CITY</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_SETTLEMENT_PRODUCTION_PER_INDUSTRIAL_CITY" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_13</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_CITY_IS_CITY"/>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">2</Argument>
+		<Argument name="CityStateType">INDUSTRIAL</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_13_DESCRIPTION</String>
+	</Modifier>
+	<Modifier id="MOD_ML_EXP_CS_INDUSTRIAL_SETTLEMENT_PRODUCTION_PER_INDUSTRIAL_TOWN" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_SETTLEMENT_PRODUCTION_PER_INDUSTRIAL_TOWN</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_SETTLEMENT_PRODUCTION_PER_INDUSTRIAL_TOWN" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_13</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_CITY_IS_TOWN"/>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">4</Argument>
+		<Argument name="CityStateType">INDUSTRIAL</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_13_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_INDUSTRIAL_PRODUCTION_ON_WAREHOUSE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_PRODUCTION_ON_WAREHOUSE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_INDUSTRIAL_PRODUCTION_ON_WAREHOUSE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_CONSTRUCTIBLE_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_14</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Tag">WAREHOUSE</Argument>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="Amount">1</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_14_DESCRIPTION</String>
+	</Modifier>
+
+	<!-- Happiness Suzerain Bonuses--> 
+	<Modifier id="MOD_ML_EXP_CS_ADD_BLACK_PEPPER" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_ADD_BLACK_PEPPER</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_ADD_BLACK_PEPPER" collection="COLLECTION_PLAYER_CAPITAL_CITY" effect="EFFECT_CITY_ADD_RESOURCE_TO_PLOT" permanent="true">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_15</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="ResourceType">RESOURCE_ML_BLACK_PEPPER</Argument>
+	</Modifier>
+
+
+	<Modifier id="MOD_ML_EXP_CS_GOLDEN_AGE_SCIENCE_PER_HAPPINESS_CITY" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_GOLDEN_AGE_SCIENCE_PER_HAPPINESS_CITY</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_GOLDEN_AGE_SCIENCE_PER_HAPPINESS_CITY" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_16</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_CITY_IS_CITY"/>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_SCIENCE</Argument>
+		<Argument name="Amount">2</Argument>
+		<Argument name="CityStateType">HAPPINESS</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_16_DESCRIPTION</String>
+	</Modifier>
+	<Modifier id="MOD_ML_EXP_CS_GOLDEN_AGE_SCIENCE_PER_HAPPINESS_TOWN" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_GOLDEN_AGE_SCIENCE_PER_HAPPINESS_TOWN</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_GOLDEN_AGE_SCIENCE_PER_HAPPINESS_TOWN" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_16</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_CITY_IS_TOWN"/>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_SCIENCE</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="CityStateType">HAPPINESS</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_16_DESCRIPTION</String>
+	</Modifier>
+	<Modifier id="MOD_ML_EXP_CS_GOLDEN_AGE_CULTURE_PER_HAPPINESS_CITY" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_GOLDEN_AGE_CULTURE_PER_HAPPINESS_CITY</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_GOLDEN_AGE_CULTURE_PER_HAPPINESS_CITY" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_16</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_CITY_IS_CITY"/>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_CULTURE</Argument>
+		<Argument name="Amount">2</Argument>
+		<Argument name="CityStateType">HAPPINESS</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_16_DESCRIPTION</String>
+	</Modifier>
+	<Modifier id="MOD_ML_EXP_CS_GOLDEN_AGE_CULTURE_PER_HAPPINESS_TOWN" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_GOLDEN_AGE_CULTURE_PER_HAPPINESS_TOWN</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_GOLDEN_AGE_CULTURE_PER_HAPPINESS_TOWN" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_16</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_CITY_IS_TOWN"/>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_CULTURE</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="CityStateType">HAPPINESS</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_16_DESCRIPTION</String>
+	</Modifier>
+	<Modifier id="MOD_ML_EXP_CS_GOLDEN_AGE_GOLD_PER_HAPPINESS_CITY" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_GOLDEN_AGE_GOLD_PER_HAPPINESS_CITY</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_GOLDEN_AGE_GOLD_PER_HAPPINESS_CITY" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_16</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_CITY_IS_CITY"/>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_GOLD</Argument>
+		<Argument name="Amount">2</Argument>
+		<Argument name="CityStateType">HAPPINESS</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_16_DESCRIPTION</String>
+	</Modifier>
+	<Modifier id="MOD_ML_EXP_CS_GOLDEN_AGE_GOLD_PER_HAPPINESS_TOWN" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_GOLDEN_AGE_GOLD_PER_HAPPINESS_TOWN</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_GOLDEN_AGE_GOLD_PER_HAPPINESS_TOWN" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_16</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_CITY_IS_TOWN"/>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_GOLD</Argument>
+		<Argument name="Amount">1</Argument>
+		<Argument name="CityStateType">HAPPINESS</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_16_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_HAPPINESS_HAPPINESS_ON_GREAT_WORKS" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_HAPPINESS_HAPPINESS_ON_GREAT_WORKS</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_HAPPINESS_HAPPINESS_ON_GREAT_WORKS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_GREAT_WORK">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_17</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
+		<Argument name="Amount">2</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_17_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_RELIC" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_RELIC</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_RELIC" collection="COLLECTION_PLAYER_CAPITAL_CITY" effect="EFFECT_CITY_GRANT_GREAT_WORK" permanent="true">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_17</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Amount">1</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_HOLY_CITY_TREASURE_FLEET" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_HOLY_CITY_TREASURE_FLEET</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_HOLY_CITY_TREASURE_FLEET" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_ADJUST_CITY_AUTO_TREASURE_FLEET">
+		<SubjectRequirements type="REQUIREMENTSET_TEST_ALL">
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_18</Argument>
+			</Requirement>
+			<Requirement type="REQUIREMENT_CITY_IS_ORIGINAL_OWNER"/>
+			<Requirement type="REQUIREMENT_CITY_IS_HOLY_CITY"/>
+		</SubjectRequirements>
+		<Argument name="VP">2</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_18_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_TEMPLE_HAPPINESS_PER_TYPE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_TEMPLE_HAPPINESS_PER_TYPE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_TEMPLE_HAPPINESS_PER_TYPE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_CONSTRUCTIBLE_YIELD_PER_SUZERAINED_CITY_STATE_TYPE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_19</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="CityStateType">HAPPINESS</Argument>
+		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
+		<Argument name="ConstructibleType">BUILDING_TEMPLE</Argument>
+		<Argument name="Amount">2</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_DISTANT_LANDS_HAPPINESS" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_DISTANT_LANDS_HAPPINESS</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_DISTANT_LANDS_HAPPINESS" collection="COLLECTION_OWNER" effect="EFFECT_ATTACH_MODIFIERS">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_20</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="ModifierId">ATTACH_ATTACH_MOD_ML_EXP_CS_DISTANT_LANDS_HAPPINESS</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_ATTACH_MOD_ML_EXP_CS_DISTANT_LANDS_HAPPINESS" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_CITY_IS_DISTANT_LANDS"/>
+		</SubjectRequirements>
+		<Argument name="Amount">5</Argument>
+		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_20_DESCRIPTION</String>
+	</Modifier>
+
+	<Modifier id="MOD_ML_EXP_CS_HAPPINESS_HAPPINESS_ON_WAREHOUSE" collection="COLLECTION_MAJOR_PLAYERS" effect="EFFECT_ATTACH_MODIFIERS" owner-stack-limit="1">
+		<Argument name="ModifierId">ATTACH_MOD_ML_EXP_CS_HAPPINESS_HAPPINESS_ON_WAREHOUSE</Argument>
+	</Modifier>
+	<Modifier id="ATTACH_MOD_ML_EXP_CS_HAPPINESS_HAPPINESS_ON_WAREHOUSE" collection="COLLECTION_PLAYER_CITIES" effect="EFFECT_CITY_ADJUST_CONSTRUCTIBLE_YIELD">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_PLAYER_ELIGIBLE_CS_BONUS">
+				<Argument name="CityStateBonus">CITY_STATE_BONUS_ML_EXPLORATION_21</Argument>
+			</Requirement>
+		</SubjectRequirements>
+		<Argument name="Tag">WAREHOUSE</Argument>
+		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
+		<Argument name="Amount">1</Argument>
+		<String context="Preview">LOC_CITY_STATE_BONUS_ML_EXPLORATION_21_DESCRIPTION</String>
+	</Modifier>
+
+</GameEffects>

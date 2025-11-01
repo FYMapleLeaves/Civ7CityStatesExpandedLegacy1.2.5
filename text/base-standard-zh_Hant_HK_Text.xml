@@ -1,0 +1,36 @@
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_AGRICULTURAL_NAME" Language="zh_Hant_HK">
+        <Text>农业</Text>
+      </Replace>
+    <Replace Tag="LOC_INDUSTRIAL_NAME" Language="zh_Hant_HK">
+        <Text>工业</Text>
+    </Replace>
+	  <Replace Tag="LOC_HAPPINESS_NAME" Language="zh_Hant_HK">
+        <Text>幸福</Text>
+    </Replace>
+
+    <Replace Tag="LOC_RESOURCE_ML_MAIZE_NAME" Language="zh_Hant_HK">
+      <Text>玉米（不可交易）</Text>
+    </Replace>
+    <Replace Tag="LOC_RESOURCE_ML_TYRIAN_PURPLE_NAME" Language="zh_Hant_HK">
+      <Text>骨螺紫（不可交易）</Text>
+    </Replace>
+    <Replace Tag="LOC_RESOURCE_ML_POTATO_NAME" Language="zh_Hant_HK">
+      <Text>土豆（不可交易）</Text>
+    </Replace>
+    <Replace Tag="LOC_RESOURCE_ML_BLACK_PEPPER_NAME" Language="zh_Hant_HK">
+      <Text>黑胡椒（不可交易）</Text>
+    </Replace>
+    <Replace Tag="LOC_RESOURCE_ML_HYBRID_RICE_NAME" Language="zh_Hant_HK">
+      <Text>杂交水稻（不可交易）</Text>
+    </Replace>
+    <Replace Tag="LOC_RESOURCE_ML_CHAMPAGNE_NAME" Language="zh_Hant_HK">
+      <Text>香槟（不可交易）</Text>
+    </Replace>
+    <Replace Tag="LOC_RESOURCE_ML_RARE_EARTHS_NAME" Language="zh_Hant_HK">
+      <Text>稀土（不可交易）</Text>
+    </Replace>
+
+  </LocalizedText>
+</Database>

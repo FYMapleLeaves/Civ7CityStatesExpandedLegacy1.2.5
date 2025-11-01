@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Kinds>
+
+	</Kinds>
+	<Types>
+		<!--Antiquity Age resources-->
+		<Row Type="RESOURCE_ML_MAIZE" Kind="KIND_RESOURCE"/>
+		<Row Type="RESOURCE_ML_TYRIAN_PURPLE" Kind="KIND_RESOURCE"/>
+		
+
+		<!--Exploration Age resources-->
+		<Row Type="RESOURCE_ML_POTATO" Kind="KIND_RESOURCE"/>
+		<Row Type="RESOURCE_ML_BLACK_PEPPER" Kind="KIND_RESOURCE"/>
+
+		<!--Modern Age resources-->
+		<Row Type="RESOURCE_ML_HYBRID_RICE" Kind="KIND_RESOURCE"/>
+		<Row Type="RESOURCE_ML_CHAMPAGNE" Kind="KIND_RESOURCE"/>
+		<Row Type="RESOURCE_ML_RARE_EARTHS" Kind="KIND_RESOURCE"/>
+
+		<!--ResourceClasses-->
+
+	</Types>
+	<Resources>
+		<!--Antiquity Hemispheres 0=Home Lands only 1= Distantlands only-->
+		<Row ResourceType="RESOURCE_ML_MAIZE" Name="LOC_RESOURCE_ML_MAIZE_NAME" Tooltip="LOC_ANT_RESOURCE_ML_MAIZE_TOOLTIP" ResourceClassType="RESOURCECLASS_CITY" Weight="10" Tradeable="false"/>
+		<Row ResourceType="RESOURCE_ML_TYRIAN_PURPLE" Name="LOC_RESOURCE_ML_TYRIAN_PURPLE_NAME" Tooltip="LOC_ANT_RESOURCE_ML_TYRIAN_PURPLE_TOOLTIP" ResourceClassType="RESOURCECLASS_CITY" Weight="10" Tradeable="false"/>
+		
+		<!--  Exploration-->
+		<Row ResourceType="RESOURCE_ML_POTATO" Name="LOC_RESOURCE_ML_POTATO_NAME" Tooltip="LOC_EXP_RESOURCE_ML_POTATO_TOOLTIP" ResourceClassType="RESOURCECLASS_CITY" Weight="10" Tradeable="false"/>
+		<Row ResourceType="RESOURCE_ML_BLACK_PEPPER" Name="LOC_RESOURCE_ML_BLACK_PEPPER_NAME" Tooltip="LOC_EXP_RESOURCE_ML_BLACK_PEPPER_TOOLTIP" ResourceClassType="RESOURCECLASS_CITY" Weight="10" Tradeable="false"/>
+
+		<!--Modern-->
+		<Row ResourceType="RESOURCE_ML_HYBRID_RICE" Name="LOC_RESOURCE_ML_HYBRID_RICE_NAME" Tooltip="LOC_MOD_RESOURCE_ML_HYBRID_RICE_TOOLTIP" ResourceClassType="RESOURCECLASS_CITY" Weight="10" Tradeable="false"/>
+		<Row ResourceType="RESOURCE_ML_CHAMPAGNE" Name="LOC_RESOURCE_ML_CHAMPAGNE_NAME" Tooltip="LOC_MOD_RESOURCE_ML_CHAMPAGNE_TOOLTIP" ResourceClassType="RESOURCECLASS_CITY" Weight="10" Tradeable="false"/>
+		<Row ResourceType="RESOURCE_ML_RARE_EARTHS" Name="LOC_RESOURCE_ML_RARE_EARTHS_NAME" Tooltip="LOC_MOD_RESOURCE_ML_RARE_EARTHS_TOOLTIP" ResourceClassType="RESOURCECLASS_CITY" Weight="10" Tradeable="false"/>
+
+	</Resources>
+	<ResourceClasses>
+
+	</ResourceClasses>
+	<Resource_Distribution>
+
+	</Resource_Distribution>
+	<Resource_YieldChanges>
+		<!--Yield Changes - Antiquity-->
+
+		<!--Yield Changes - Exploration-->
+
+		<!--Yield Changes - Modern-->
+
+	</Resource_YieldChanges>
+	<Resource_RequiredLeaders>
+
+	</Resource_RequiredLeaders>
+	<!-- <Resource_RequiredCivs>
+	Civs don't belong here in base standard
+	</Resource_RequiredCivs> -->
+	<Resource_ValidAges>
+		<!--Luxuries - Antiquity-->
+
+		<!--Luxuries - Exploration-->
+
+		<!--Luxuries - Modern-->
+
+		<!--Strategics - Antiquity-->
+		<Row ResourceType="RESOURCE_ML_MAIZE" AgeType="AGE_ANTIQUITY"/>
+		<Row ResourceType="RESOURCE_ML_TYRIAN_PURPLE" AgeType="AGE_ANTIQUITY"/>
+
+		<!--Strategics - Exploration-->
+		<Row ResourceType="RESOURCE_ML_POTATO" AgeType="AGE_EXPLORATION"/>
+		<Row ResourceType="RESOURCE_ML_BLACK_PEPPER" AgeType="AGE_EXPLORATION"/>
+
+		<!--Strategics - Modern-->
+		<Row ResourceType="RESOURCE_ML_HYBRID_RICE" AgeType="AGE_MODERN"/>
+		<Row ResourceType="RESOURCE_ML_CHAMPAGNE" AgeType="AGE_MODERN"/>
+		<Row ResourceType="RESOURCE_ML_RARE_EARTHS" AgeType="AGE_MODERN"/>
+
+	</Resource_ValidAges>
+	<Resource_ValidBiomes>
+		<!--Luxuries - Antiquity-->
+	
+		<!--Luxuries - Exploration-->
+
+		<!--Luxuries - Modern-->
+
+		<!--Strategics - Antiquity-->
+
+		<!--Strategics - Exploration-->
+
+		<!--Strategics - Modern-->
+
+	</Resource_ValidBiomes>
+	<GameModifiers>
+	</GameModifiers>
+	<Modifiers>
+	</Modifiers>
+	<ModifierArguments>
+	</ModifierArguments>
+</Database>

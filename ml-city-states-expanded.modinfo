@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="ml-city-states-expanded" version="1"
+	xmlns="ModInfo">
+	<Properties>
+		<Name>LOC_MODULE_ML_CITY_STATES_EXPANDED_NAME</Name>
+		<Description>LOC_MODULE_ML_CITY_STATES_EXPANDED_DESCRIPTION</Description>
+		<Authors>Maple_Leaves</Authors>
+		<Package>MOD</Package>
+	</Properties>
+	<Dependencies>
+		<Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+	</Dependencies>
+	<References>
+		<Mod id="age-antiquity" title="LOC_MODULE_AGE_ANTIQUITY_NAME"/>
+		<Mod id="age-exploration" title="LOC_MODULE_AGE_EXPLORATION_NAME"/>
+		<Mod id="age-modern" title="Age - Modern"/>
+	</References>
+	<ActionCriteria>
+		<Criteria id="antiquity-age-current">
+			<AgeInUse>AGE_ANTIQUITY</AgeInUse>
+		</Criteria>
+		<Criteria id="exploration-age-current">
+			<AgeInUse>AGE_EXPLORATION</AgeInUse>
+		</Criteria>
+		<Criteria id="modern-age-current">
+			<AgeInUse>AGE_MODERN</AgeInUse>
+		</Criteria>	
+		<Criteria id="antiquity-age-persist" any="true">
+			<AgeInUse>AGE_ANTIQUITY</AgeInUse>
+			<AgeInUse>AGE_EXPLORATION</AgeInUse>
+			<AgeInUse>AGE_MODERN</AgeInUse>
+		</Criteria>
+		<Criteria id="exploration-age-persist" any="true">
+			<AgeInUse>AGE_EXPLORATION</AgeInUse>
+			<AgeInUse>AGE_MODERN</AgeInUse>
+		</Criteria>
+		<Criteria id="modern-age-persist" any="true">
+			<AgeInUse>AGE_MODERN</AgeInUse>
+		</Criteria>
+		<Criteria id="always">
+			<AlwaysMet></AlwaysMet>
+		</Criteria>
+		<Criteria id="antiquity-age-current-ml-unit-portrait-fix">
+			<AgeInUse>AGE_ANTIQUITY</AgeInUse>
+            <ModInUse>ml-unit-portrait-fix</ModInUse>
+        </Criteria>
+		<Criteria id="bz-map-trix-in-use">
+            <ModInUse>bz-map-trix</ModInUse>
+        </Criteria>
+	</ActionCriteria>
+	<ActionGroups>
+		<ActionGroup id="base-game-main-mlcsex" scope="game" criteria="always">
+			<Properties>
+				<LoadOrder>10</LoadOrder>
+			</Properties>
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/resources-base-standard.xml</Item>
+					<Item>data/independents-base-standard.xml</Item>
+					<Item>data/citystates-schema.sql</Item>
+					
+				</UpdateDatabase>
+				<ImportFiles>
+                    <Item>textures/bonus_agricultural.png</Item>
+					<Item>textures/bonus_happiness.png</Item>
+					<Item>textures/bonus_industrial.png</Item>
+					<Item>textures/bonustype_agricultural.png</Item>
+					<Item>textures/bonustype_happiness.png</Item>
+					<Item>textures/bonustype_industrial.png</Item>
+
+					<Item>textures/resicon_ml_black_pepper.png</Item>
+					<Item>textures/resicon_ml_champagne.png</Item>
+					<Item>textures/resicon_ml_hybrid_rice.png</Item>
+					<Item>textures/resicon_ml_maize.png</Item>
+					<Item>textures/resicon_ml_potato.png</Item>					
+					<Item>textures/resicon_ml_rare_earths.png</Item>
+					<Item>textures/resicon_ml_tyrian_purple.png</Item>
+
+					<Item>textures/unitflag_militiaman.png</Item>
+                </ImportFiles>
+				<UpdateIcons>
+					<Item>icon/icons.xml</Item>
+				</UpdateIcons>
+				<UpdateText>
+					<Item>text/base-standard-en_US_Text.xml</Item>
+					<Item locale="zh_Hans_CN">text/base-standard-zh_Hans_CN_Text.xml</Item>
+					<Item locale="zh_Hant_HK">text/base-standard-zh_Hant_HK_Text.xml</Item>
+				</UpdateText>
+			</Actions>
+		</ActionGroup>
+		<ActionGroup id="base-game-main-mlcsex-ui" scope="game" criteria="always">
+			<Properties>
+				<LoadOrder>10000</LoadOrder>
+			</Properties>
+			<Actions>
+				<UIScripts>
+					<Item>ui/city-banners/mlcs-city-banners-decorator.js</Item>
+
+					<Item>ui/diplomacy-actions/mlcs-panel-diplomacy-actions-decorator.js</Item>
+					<!-- <Item>ui/diplomacy/diplomacy-manager.js</Item> -->
+                </UIScripts>
+				<ImportFiles>
+					<Item>ui/city-banners/mlcs-city-banners-decorator.css</Item>
+				</ImportFiles>
+			</Actions>
+		</ActionGroup>
+	
+		<ActionGroup id="antiquity-age-persist-mlcsex" scope="game" criteria="antiquity-age-persist">
+			<Properties>
+				<LoadOrder>10</LoadOrder>
+			</Properties>
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/independents-legacy-antiquity.xml</Item>
+				</UpdateDatabase>
+				<UpdateText>	
+					<Item>text/antiquity-ip-text-en_US.xml</Item>
+					<Item locale="zh_Hans_CN">text/antiquity-ip-text-zh_Hans_CN.xml</Item>	
+					<Item locale="zh_Hant_HK">text/antiquity-ip-text-zh_Hant_HK.xml</Item>
+				</UpdateText>
+			</Actions>
+		</ActionGroup>
+		
+		<ActionGroup id="antiquity-age-current-mlcsex" scope="game" criteria="antiquity-age-current">
+			<Properties>
+				<LoadOrder>10</LoadOrder>
+			</Properties>
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/independents-antiquity.xml</Item>
+					<Item>data/independents-gameeffects-antiquity.xml</Item>
+
+					<Item>data/units-antiquity.xml</Item>
+					<Item>data/units-gameeffects-antiquity.xml</Item>
+
+					<Item>data/resources-antiquity.xml</Item>
+					<Item>data/resources-gameeffects-antiquity.xml</Item>
+				</UpdateDatabase>
+
+				<UpdateText>	
+					<Item>text/antiquity-cs-text-en_US.xml</Item>
+					<Item locale="zh_Hans_CN">text/antiquity-cs-text-zh_Hans_CN.xml</Item>
+					<Item locale="zh_Hant_HK">text/antiquity-cs-text-zh_Hant_HK.xml</Item>
+				</UpdateText>
+				
+				<UpdateVisualRemaps>
+					<Item>data/visual-remaps-antiquity.xml</Item>
+				</UpdateVisualRemaps>
+			</Actions>
+		</ActionGroup>
+
+		<ActionGroup id="antiquity-age-current-mlcsex-unit-portraits" scope="game" criteria="antiquity-age-current-ml-unit-portrait-fix">
+			<Properties>
+				<LoadOrder>100</LoadOrder>
+			</Properties>
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/unit-portraits-support.sql</Item>
+				</UpdateDatabase>
+			</Actions>
+		</ActionGroup>
+
+		<ActionGroup id="exploration-age-persist-mlcsex" scope="game" criteria="exploration-age-persist">
+			<Properties>
+				<LoadOrder>10</LoadOrder>
+			</Properties>
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/independents-legacy-exploration.xml</Item>
+				</UpdateDatabase>
+				<UpdateText>
+					<Item>text/exploration-ip-text-en_US.xml</Item>
+					<Item locale="zh_Hans_CN">text/exploration-ip-text-zh_Hans_CN.xml</Item>
+					<Item locale="zh_Hant_HK">text/exploration-ip-text-zh_Hant_HK.xml</Item>
+				</UpdateText>
+			</Actions>
+		</ActionGroup>
+
+		<ActionGroup id="exploration-age-current-mlcsex" scope="game" criteria="exploration-age-current">
+			<Properties>
+				<LoadOrder>10</LoadOrder>
+			</Properties>
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/independents-exploration.xml</Item>
+					<Item>data/independents-gameeffects-exploration.xml</Item>
+
+					<Item>data/resources-exploration.xml</Item>
+					<Item>data/resources-gameeffects-exploration.xml</Item>
+				</UpdateDatabase>
+				<UpdateText>
+					<Item>text/exploration-cs-text-en_US.xml</Item>
+					<Item locale="zh_Hans_CN">text/exploration-cs-text-zh_Hans_CN.xml</Item>
+					<Item locale="zh_Hant_HK">text/exploration-cs-text-zh_Hant_HK.xml</Item>
+				</UpdateText>
+			</Actions>
+		</ActionGroup>
+
+		<ActionGroup id="modern-age-current-mlcsex" scope="game" criteria="modern-age-current">
+			<Properties>
+				<LoadOrder>10</LoadOrder>
+			</Properties>
+			<Actions>
+				<UpdateDatabase>
+					<Item>data/independents-modern.xml</Item>
+					<Item>data/independents-gameeffects-modern.xml</Item>
+
+					<Item>data/resources-modern.xml</Item>
+					<Item>data/resources-gameeffects-modern.xml</Item>
+				</UpdateDatabase>
+				<UpdateText>
+					<Item>text/modern-cs-text-en_US.xml</Item>
+					<Item locale="zh_Hans_CN">text/modern-cs-text-zh_Hans_CN.xml</Item>
+					<Item locale="zh_Hant_HK">text/modern-cs-text-zh_Hant_HK.xml</Item>
+					
+					<Item>text/modern-ip-text-en_US.xml</Item>
+					<Item locale="zh_Hans_CN">text/modern-ip-text-zh_Hans_CN.xml</Item>
+					<Item locale="zh_Hant_HK">text/modern-ip-text-zh_Hant_HK.xml</Item>
+				</UpdateText>
+			</Actions>
+		</ActionGroup>
+		
+		<ActionGroup id="shell-mlcsex" scope="shell" criteria="always">
+			<Actions>
+				<UpdateDatabase>
+		
+				</UpdateDatabase>
+				<ImportFiles>
+                    <Item>textures/bonus_agricultural.png</Item>
+					<Item>textures/bonus_happiness.png</Item>
+					<Item>textures/bonus_industrial.png</Item>
+					<Item>textures/bonustype_agricultural.png</Item>
+					<Item>textures/bonustype_happiness.png</Item>
+					<Item>textures/bonustype_industrial.png</Item>
+
+					<Item>textures/resicon_ml_black_pepper.png</Item>
+					<Item>textures/resicon_ml_champagne.png</Item>
+					<Item>textures/resicon_ml_hybrid_rice.png</Item>
+					<Item>textures/resicon_ml_maize.png</Item>
+					<Item>textures/resicon_ml_potato.png</Item>					
+					<Item>textures/resicon_ml_rare_earths.png</Item>
+					<Item>textures/resicon_ml_tyrian_purple.png</Item>
+
+					<Item>textures/unitflag_militiaman.png</Item>
+                </ImportFiles>
+				<UpdateIcons>
+					<Item>icon/icons.xml</Item>
+				</UpdateIcons>
+				<UpdateText>
+
+				</UpdateText>
+
+			</Actions>
+		</ActionGroup>
+	</ActionGroups>
+	<LocalizedText>
+		<File>text/ModuleText.xml</File>
+	</LocalizedText>
+</Mod>

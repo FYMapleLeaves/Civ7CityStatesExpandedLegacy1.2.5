@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+  <EnglishText>
+    
+    <!-- resource -->
+    <Row Tag="LOC_ANT_RESOURCE_ML_MAIZE_TOOLTIP" >
+      <Text>+4[icon:YIELD_FOOD] Food, +5%[icon:YIELD_FOOD] Food</Text>
+    </Row>
+    <Row Tag="LOC_ANT_RESOURCE_ML_TYRIAN_PURPLE_TOOLTIP" >
+      <Text>+4[icon:YIELD_HAPPINESS] Happiness, +5%[icon:YIELD_HAPPINESS] Happiness</Text>
+    </Row>
+
+    <!-- unit -->
+    <Row Tag="LOC_UNIT_MILITIAMAN_NAME" >
+      <Text>Militiaman</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_MILITIAMAN_DESCRIPTION" >
+      <Text>City-State Unique Infantry Unit. +5 [icon:NAR_REW_COMBAT]Combat Strength in Rural tiles.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_PAGE_UNIT_MILITIAMAN_CHAPTER_HISTORY_PARA_1" >
+      <Text>"Militiaman" or "Militia", as a non-professional armed force, existed not only in ancient Chinese history, such as the Fubing (militia system) of the Tang Dynasty, but also in countries like Rome and Greece, such as the Roman legions and hoplites. Its core lies in the mutual transformation between the identity of a farmer and that of a soldier. However, as land annexation became increasingly severe, conscripting militiamen became unsustainable. The rise of professional armies and standing armies has basically replaced the ecological niche of militias.</Text>
+    </Row>
+    <Row Tag="LOC_PEDIA_PAGE_UNIT_MILITIAMAN_CHAPTER_HISTORY_PARA_2" >
+      <Text>After the Middle Ages, militias continued to exist. In free cities such as those in Italy, citizens would often spontaneously organize armed forces to defend their cities.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_MILITIAMAN_PREVIEW" >
+      <Text>+{1_Amount} in Rural tiles ({LOC_UNIT_MILITIAMAN_NAME})</Text>
+    </Row>
+
+    <!-- Remap -->
+    <Row Tag="LOC_REMAP_MILITIAMAN" >
+      <Text>Militiaman use models of warriors.</Text>
+    </Row>
+    
+    <!-- Agricultural -->
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_1_NAME" >
+      <Text>Maize</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_1_DESCRIPTION" >
+      <Text>Receive the Maize [icon:RADIAL_RESOURCES]Resource in the [icon:NOTIFICATION_SELECT_CAPITAL]Capital. Maize provides +4[icon:YIELD_FOOD] Food and +5%[icon:YIELD_FOOD] Food.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_2_NAME" >
+      <Text>Roman Baths</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_2_DESCRIPTION" >
+      <Text>+2 [icon:YIELD_FOOD]Food on Baths for each [icon:CITYSTATE]Agricultural City-State you are Suzerain of.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_3_NAME" >
+      <Text>Spice Merchant</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_3_DESCRIPTION" >
+      <Text>Gardens and Baths gain +1 [icon:RADIAL_RESOURCES]Resource Capacity.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_4_NAME" >
+      <Text>Abundance</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_4_DESCRIPTION" >
+      <Text>+1[icon:SETTLEMENT_LIMIT]Settlement Limit.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_5_NAME" >
+      <Text>Village Guard</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_5_DESCRIPTION" >
+      <Text>Allows the training of the Militiaman Land Unit. +5 [icon:NAR_REW_COMBAT]Combat Strength in Rural tiles. Militiaman generate +3[icon:YIELD_FOOD] Food when stationed in a Settlement you own.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_6_NAME" >
+      <Text>Prosperity</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_6_DESCRIPTION" >
+      <Text>Farms, Plantations, Pastures and Fishing Boats +1[icon:YIELD_FOOD] Food.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_7_NAME" >
+      <Text>Ears of Grain Filling a Cart</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_7_DESCRIPTION" >
+      <Text>+1[icon:YIELD_FOOD] Food on [icon:YIELD_WAREHOUSE]Warehouse Buildings. This bonus can be chosen by multiple Civilizations.</Text>
+    </Row>
+    
+    <!-- Industrial-->
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_8_NAME" >
+      <Text>Hiring Labor</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_8_DESCRIPTION" >
+      <Text>+2 [icon:YIELD_PRODUCTION]Production on [icon:YIELD_PRODUCTION]Production Buildings.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_9_NAME" >
+      <Text>Patterned drawloom</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_9_DESCRIPTION" >
+      <Text>+1 [icon:YIELD_PRODUCTION]Production in Settlements for each [icon:CITYSTATE]Industrial City-State you are Suzerain of. Doubled in [icon:YIELD_TOWNS]Towns.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_10_NAME" >
+      <Text>Skilled Workforce</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_10_DESCRIPTION" >
+      <Text>+30%[icon:YIELD_PRODUCTION] Production towards Civilian and Support Units.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_11_NAME" >
+      <Text>Craft Experience</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_11_DESCRIPTION" >
+      <Text>+2[icon:YIELD_PRODUCTION] Production on displayed [icon:NAR_REW_GREATWORK]Codices.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_12_NAME" >
+      <Text>Mining Unions</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_12_DESCRIPTION" >
+      <Text>Mines, Quarries, and Clay Pits +1[icon:YIELD_PRODUCTION] Production.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_13_NAME" >
+      <Text>High-Quality Wood</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_13_DESCRIPTION" >
+      <Text>Woodcutters and Camps +1[icon:YIELD_PRODUCTION] Production.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_14_NAME" >
+      <Text>Abundant Grain and Rotting Coins</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_14_DESCRIPTION" >
+      <Text>+1[icon:YIELD_PRODUCTION] Production on [icon:YIELD_WAREHOUSE]Warehouse Buildings. This bonus can be chosen by multiple Civilizations.</Text>
+    </Row>
+
+    <!-- Happiness-->
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_15_NAME" >
+      <Text>Tyrian Purple</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_15_DESCRIPTION" >
+      <Text>Receive the Tyrian Purple [icon:RADIAL_RESOURCES]Resource in the [icon:NOTIFICATION_SELECT_CAPITAL]Capital. Tyrian Purple provides +4[icon:YIELD_HAPPINESS] Happiness and +5%[icon:YIELD_HAPPINESS] Happiness.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_16_NAME" >
+      <Text>Bread and Circuses</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_16_DESCRIPTION" >
+      <Text>+50% Celebration duration.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_17_NAME" >
+      <Text>Spiritual food</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_17_DESCRIPTION" >
+      <Text>+3[icon:YIELD_HAPPINESS] Happiness on displayed [icon:NAR_REW_GREATWORK]Codices.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_18_NAME" >
+      <Text>Preferential treatment of talents</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_18_DESCRIPTION" >
+      <Text>+100%[icon:YIELD_HAPPINESS] Happiness towards maintaining Specialists.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_19_NAME" >
+      <Text>Pax Romana</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_19_DESCRIPTION" >
+      <Text>+2 [icon:YIELD_HAPPINESS]Happiness on Altars for each [icon:CITYSTATE]Happiness City-State you are Suzerain of.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_20_NAME" >
+      <Text>Cyrus Cylinder</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_20_DESCRIPTION" >
+      <Text>Settlement that not found by you +5[icon:YIELD_HAPPINESS] Happiness.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_21_NAME" >
+      <Text>Full Granaries</Text>
+    </Row>
+    <Row Tag="LOC_CITY_STATE_BONUS_ML_ANTIQUITY_21_DESCRIPTION" >
+      <Text>+1[icon:YIELD_HAPPINESS] Happiness on [icon:YIELD_WAREHOUSE]Warehouse Buildings. This bonus can be chosen by multiple Civilizations.</Text>
+    </Row>
+
+
+  </EnglishText>
+</Database>

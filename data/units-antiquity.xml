@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<Types>
+		
+		<Row Type="UNIT_MILITIAMAN" Kind="KIND_UNIT"/>
+		
+		<Row Type="ABILITY_MILITIAMAN" Kind="KIND_ABILITY"/>
+		<Row Type="ABILITY_MILITIAMAN_STRENGTH" Kind="KIND_ABILITY"/>
+
+	</Types>
+	<Units>
+		
+		<Row UnitType="UNIT_MILITIAMAN" Name="LOC_UNIT_MILITIAMAN_NAME" Description="LOC_UNIT_MILITIAMAN_DESCRIPTION" Tier="1" Maintenance="1" BaseSightRange="2" BaseMoves="2" UnitMovementClass="UNIT_MOVEMENT_CLASS_FOOT" Domain="DOMAIN_LAND" CoreClass="CORE_CLASS_MILITARY" FormationClass="FORMATION_CLASS_LAND_COMBAT" ZoneOfControl="true" TraitType="TRAIT_LEADER_MINOR_CIV" />
+		
+	</Units>
+	<Unit_Stats>
+		
+		<Row UnitType="UNIT_MILITIAMAN" Combat="25"/>
+	</Unit_Stats>
+	<Unit_Costs>
+		
+		<Row UnitType="UNIT_MILITIAMAN" YieldType="YIELD_PRODUCTION" Cost="30"/>
+		
+	</Unit_Costs>
+	<UnitUpgrades>
+		
+	</UnitUpgrades>
+	<UnitReplaces>
+		
+	</UnitReplaces>
+	<Unit_TransitionRetains>
+		
+	</Unit_TransitionRetains>
+	<AiUnitEfficiencyBonuses>
+
+	</AiUnitEfficiencyBonuses>
+	<Tags>
+		
+		<Row Tag="UNIT_CLASS_MILITIAMAN" Category="UNIT_CLASS"/>
+		
+	</Tags>
+	<TypeTags>
+		
+		<Row Type="UNIT_MILITIAMAN" Tag="UNIT_CLASS_COMBAT"/>
+		<Row Type="UNIT_MILITIAMAN" Tag="UNIT_CLASS_MELEE"/>
+		<Row Type="UNIT_MILITIAMAN" Tag="UNIT_CLASS_INFANTRY"/>
+		<Row Type="UNIT_MILITIAMAN" Tag="UNIT_CLASS_MILITIAMAN"/>
+		
+	</TypeTags>
+	<UnitClass_Abilities>
+		
+		<Row UnitAbilityType="ABILITY_MILITIAMAN" UnitClassType="UNIT_CLASS_MILITIAMAN"/>
+		<Row UnitAbilityType="ABILITY_MILITIAMAN_STRENGTH" UnitClassType="UNIT_CLASS_MILITIAMAN"/>
+		
+	</UnitClass_Abilities>
+	<UnitAbilities>
+		
+		<Row UnitAbilityType="ABILITY_MILITIAMAN" Name="LOC_UNIT_MILITIAMAN_NAME" Description="LOC_UNIT_MILITIAMAN_DESCRIPTION"/>
+		<Row UnitAbilityType="ABILITY_MILITIAMAN_STRENGTH" Name="LOC_UNIT_MILITIAMAN_NAME" Description="LOC_UNIT_MILITIAMAN_DESCRIPTION" Inactive="true"/>
+		
+	</UnitAbilities>
+	<UnitAbilityModifiers>
+	
+		<Row UnitAbilityType="ABILITY_MILITIAMAN" ModifierId="MILITIAMAN_MOD_RURAL_COMBAT_STRENGTH_ABILITY"/>
+		<Row UnitAbilityType="ABILITY_MILITIAMAN_STRENGTH" ModifierId="MILITIAMAN_MOD_RURAL_COMBAT_STRENGTH"/>
+		
+	</UnitAbilityModifiers>
+	<ChargedUnitAbilities>
+
+	</ChargedUnitAbilities>
+	<!-- Advisory Attributes -->
+	<Unit_Advisories>
+		
+		<Row UnitType="UNIT_MILITIAMAN" AdvisoryClassType="ADVISORY_CLASS_MILITARY"/>
+		
+	</Unit_Advisories>
+	<AIUnitPrioritizedActions>
+
+	</AIUnitPrioritizedActions>
+</Database>

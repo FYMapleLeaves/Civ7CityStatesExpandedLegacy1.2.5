@@ -1,0 +1,197 @@
+<?xml version="1.0" ?>
+<Database>
+  <LocalizedText>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_1_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>因陀罗补罗</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_1_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>占婆</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_2_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>吐鲁番</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_2_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>高昌回鹘</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_3_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>首里</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_3_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>琉球</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_4_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>卡卢萨</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_4_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>卡卢萨</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_5_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>弗里斯兰</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_5_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>弗里斯兰</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_6_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>太和城</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_6_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>南诏</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_7_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>钦察草原</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_7_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>钦察</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_8_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>马加斯</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_8_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>阿兰</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_9_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>谢伊峡谷</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_9_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>纳瓦霍</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_10_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>黑脚之地</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_10_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>黑脚</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_11_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>松巴·欧普</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_11_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>望加锡</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_12_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>诺夫哥罗德</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_12_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>罗斯</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_13_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>斐济</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_13_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>斐济</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_14_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>扎造</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_14_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>豪萨</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_15_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>廷巴克图</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_15_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>马里</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_16_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>托莱多</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_16_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>西班牙</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_17_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>佛罗伦萨</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_17_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>佛罗伦萨</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_18_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>纽伦堡</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_18_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>纽伦堡</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_19_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>大不里士</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_19_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>土库曼</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_20_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>兴庆府</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_20_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>党项</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_21_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>满剌加</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_21_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>满剌加</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_22_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>麻逸</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_22_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>麻逸</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_23_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>菩提伽耶</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_23_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>菩提伽耶</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_24_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>武端</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_24_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>武端</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_25_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>皇家港</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_25_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>皇家港</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_26_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>埃扎诺阿</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_26_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>威奇塔</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_27_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>佩切涅格</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_27_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>佩切涅格</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_28_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>萨曼达尔</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_28_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>可萨</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_29_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>奥农达加</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_29_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>易洛魁</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_30_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>上京龙泉府</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_30_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>渤海</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_31_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>伊威欣穆山</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_31_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>丘马什</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_32_MAJOR_NAME" Language="zh_Hant_HK">
+      <Text>雍古</Text>
+    </Replace>
+    <Replace Tag="LOC_INDEPENDENT_ML_EXPLORATION_32_MINOR_NAME" Language="zh_Hant_HK">
+      <Text>雍古</Text>
+    </Replace>
+  </LocalizedText>
+</Database>

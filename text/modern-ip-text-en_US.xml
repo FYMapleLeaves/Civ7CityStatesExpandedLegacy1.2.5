@@ -1,0 +1,167 @@
+<?xml version="1.0" ?>
+<Database>
+  <EnglishText>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_1_MAJOR_NAME">
+      <Text>Westland</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_1_MINOR_NAME">
+      <Text>Netherlands</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_2_MAJOR_NAME">
+      <Text>Ibadan</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_2_MINOR_NAME">
+      <Text>Nigeria</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_3_MAJOR_NAME">
+      <Text>Bordeaux</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_3_MINOR_NAME">
+      <Text>Bordeaux</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_4_MAJOR_NAME">
+      <Text>Abidjan</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_4_MINOR_NAME">
+      <Text>Côte d'Ivoire</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_5_MAJOR_NAME">
+      <Text>Kolkata</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_5_MINOR_NAME">
+      <Text>India</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_6_MAJOR_NAME">
+      <Text>Odessa</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_6_MINOR_NAME">
+      <Text>Odessa</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_7_MAJOR_NAME">
+      <Text>Dzaudzhikau</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_7_MINOR_NAME">
+      <Text>Ossetia</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_8_MAJOR_NAME">
+      <Text>Tirana</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_8_MINOR_NAME">
+      <Text>Albania</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_9_MAJOR_NAME">
+      <Text>Montevideo</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_9_MINOR_NAME">
+      <Text>Uruguay</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_10_MAJOR_NAME">
+      <Text>Auckland</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_10_MINOR_NAME">
+      <Text>New Zealand</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_11_MAJOR_NAME">
+      <Text>Brussels</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_11_MINOR_NAME">
+      <Text>Belgium</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_12_MAJOR_NAME">
+      <Text>Buenos Aires</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_12_MINOR_NAME">
+      <Text>Argentina</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_13_MAJOR_NAME">
+      <Text>Cardiff</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_13_MINOR_NAME">
+      <Text>Cardiff</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_14_MAJOR_NAME">
+      <Text>Singapore</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_14_MINOR_NAME">
+      <Text>Singapore</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_15_MAJOR_NAME">
+      <Text>Johannesburg</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_15_MINOR_NAME">
+      <Text>Johannesburg</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_16_MAJOR_NAME">
+      <Text>Baku</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_16_MINOR_NAME">
+      <Text>Azerbaijan</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_17_MAJOR_NAME">
+      <Text>Grozny</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_17_MINOR_NAME">
+      <Text>Chechnya</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_18_MAJOR_NAME">
+      <Text>Vaduz</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_18_MINOR_NAME">
+      <Text>Liechtenstein</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_19_MAJOR_NAME">
+      <Text>Las Vegas</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_19_MINOR_NAME">
+      <Text>Las Vegas</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_20_MAJOR_NAME">
+      <Text>Cannes</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_20_MINOR_NAME">
+      <Text>Cannes</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_21_MAJOR_NAME">
+      <Text>Baden-Baden</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_21_MINOR_NAME">
+      <Text>Baden-Baden</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_22_MAJOR_NAME">
+      <Text>Santiago</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_22_MINOR_NAME">
+      <Text>Cuba</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_23_MAJOR_NAME">
+      <Text>Asakusa</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_23_MINOR_NAME">
+      <Text>Japan</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_24_MAJOR_NAME">
+      <Text>Sydney</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_24_MINOR_NAME">
+      <Text>Australia</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_25_MAJOR_NAME">
+      <Text>Shache</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_25_MINOR_NAME">
+      <Text>Cherkesses</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_26_MAJOR_NAME">
+      <Text>Cetinje</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_26_MINOR_NAME">
+      <Text>Montenegro</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_27_MAJOR_NAME">
+      <Text>Prague</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_MODERN_27_MINOR_NAME">
+      <Text>Czech</Text>
+    </Row>
+  </EnglishText>
+</Database>

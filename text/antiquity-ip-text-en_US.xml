@@ -1,0 +1,239 @@
+<?xml version="1.0" ?>
+<Database>
+  <EnglishText>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_1_MAJOR_NAME">
+      <Text>Liangzhu</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_1_MINOR_NAME">
+      <Text>Liangzhu</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_2_MAJOR_NAME">
+      <Text>Lothal</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_2_MINOR_NAME">
+      <Text>Lothal</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_3_MAJOR_NAME">
+      <Text>Mohenjo-daro</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_3_MINOR_NAME">
+      <Text>Harappan</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_4_MAJOR_NAME">
+      <Text>Beikthano</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_4_MINOR_NAME">
+      <Text>Pyu</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_5_MAJOR_NAME">
+      <Text>Boluo</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_5_MINOR_NAME">
+      <Text>Ancient Nanyue</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_6_MAJOR_NAME">
+      <Text>Çatalhöyük</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_6_MINOR_NAME">
+      <Text>Çatalhöyük</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_7_MAJOR_NAME">
+      <Text>Pazyryk</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_7_MINOR_NAME">
+      <Text>Pazyryk</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_8_MAJOR_NAME">
+      <Text>Bactra</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_8_MINOR_NAME">
+      <Text>Bactria</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_9_MAJOR_NAME">
+      <Text>Gonur Depe</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_9_MINOR_NAME">
+      <Text>Margianian</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_10_MAJOR_NAME">
+      <Text>Larissa</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_10_MINOR_NAME">
+      <Text>Pelasgian</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_11_MAJOR_NAME">
+      <Text>Shengavit</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_11_MINOR_NAME">
+      <Text>Kura-Araxes</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_12_MAJOR_NAME">
+      <Text>Aea</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_12_MINOR_NAME">
+      <Text>Cholchis</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_13_MAJOR_NAME">
+      <Text>Yiwulu Mountain</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_13_MINOR_NAME">
+      <Text>Donghu</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_14_MAJOR_NAME">
+      <Text>Azagarium</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_14_MINOR_NAME">
+      <Text>Azagarium</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_15_MAJOR_NAME">
+      <Text>Arikamedu</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_15_MINOR_NAME">
+      <Text>Arikamedu</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_16_MAJOR_NAME">
+      <Text>Akhsikent</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_16_MINOR_NAME">
+      <Text>Akhsikent</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_17_MAJOR_NAME">
+      <Text>Hallstatt</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_17_MINOR_NAME">
+      <Text>Hallstatt</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_18_MAJOR_NAME">
+      <Text>Seuthopolis</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_18_MINOR_NAME">
+      <Text>Thracian</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_19_MAJOR_NAME">
+      <Text>Ugarit</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_19_MINOR_NAME">
+      <Text>Ugarit</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_20_MAJOR_NAME">
+      <Text>Qatna</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_20_MINOR_NAME">
+      <Text>Qatna</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_21_MAJOR_NAME">
+      <Text>Akkad</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_21_MINOR_NAME">
+      <Text>Akkadian</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_22_MAJOR_NAME">
+      <Text>Jiroft</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_22_MINOR_NAME">
+      <Text>Jiroft</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_23_MAJOR_NAME">
+      <Text>Apasha</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_23_MINOR_NAME">
+      <Text>Arzawa</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_24_MAJOR_NAME">
+      <Text>Enkomi</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_24_MINOR_NAME">
+      <Text>Alashiya</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_25_MAJOR_NAME">
+      <Text>Adaniya</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_25_MINOR_NAME">
+      <Text>Kizzuwatna</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_26_MAJOR_NAME">
+      <Text>Hekatompylos</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_26_MINOR_NAME">
+      <Text>Parthian</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_27_MAJOR_NAME">
+      <Text>Azania</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_27_MINOR_NAME">
+      <Text>Azania</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_28_MAJOR_NAME">
+      <Text>Beitian</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_28_MINOR_NAME">
+      <Text>Kangju</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_29_MAJOR_NAME">
+      <Text>Nibru</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_29_MINOR_NAME">
+      <Text>Sumer</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_30_MAJOR_NAME">
+      <Text>Teyuna</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_30_MINOR_NAME">
+      <Text>Teyuna</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_31_MAJOR_NAME">
+      <Text>Olympia</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_31_MINOR_NAME">
+      <Text>Greece</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_32_MAJOR_NAME">
+      <Text>Nazca</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_32_MINOR_NAME">
+      <Text>Nazca</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_33_MAJOR_NAME">
+      <Text>Sybaris</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_33_MINOR_NAME">
+      <Text>Greece</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_34_MAJOR_NAME">
+      <Text>Sanxingdui</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_34_MINOR_NAME">
+      <Text>Ancient Shu</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_35_MAJOR_NAME">
+      <Text>Ujjain</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_35_MINOR_NAME">
+      <Text>Ujjain</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_36_MAJOR_NAME">
+      <Text>Göbekli Tepe</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_36_MINOR_NAME">
+      <Text>Göbekli Tepe</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_37_MAJOR_NAME">
+      <Text>Ecbatana</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_37_MINOR_NAME">
+      <Text>Medes</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_38_MAJOR_NAME">
+      <Text>Pushkalavati</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_38_MINOR_NAME">
+      <Text>Gandaran</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_39_MAJOR_NAME">
+      <Text>Urkesh</Text>
+    </Row>
+    <Row Tag="LOC_INDEPENDENT_ML_ANTIQUITY_39_MINOR_NAME">
+      <Text>Hurrian</Text>
+    </Row>
+  </EnglishText>
+</Database>

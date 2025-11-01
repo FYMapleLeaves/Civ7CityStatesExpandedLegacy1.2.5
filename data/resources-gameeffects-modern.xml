@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameEffects xmlns="GameEffects">
+
+	<Modifier id="MOD_ML_HYBRID_RICE_CITY_FLAT_FOOD" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_RESOURCE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_CITY_HAS_BUILD_QUEUE"/>
+		</SubjectRequirements>
+		<Argument name="Amount">10</Argument>
+		<Argument name="YieldType">YIELD_FOOD</Argument>
+		<Argument name="ResourceType">RESOURCE_ML_HYBRID_RICE</Argument>
+		<Argument name="PercentMultiplier">false</Argument>
+	</Modifier>
+	<Modifier id="MOD_ML_HYBRID_RICE_CITY_FOOD" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_RESOURCE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_CITY_HAS_BUILD_QUEUE"/>
+		</SubjectRequirements>
+		<Argument name="Amount">10</Argument>
+		<Argument name="YieldType">YIELD_FOOD</Argument>
+		<Argument name="ResourceType">RESOURCE_ML_HYBRID_RICE</Argument>
+		<Argument name="PercentMultiplier">true</Argument>
+	</Modifier>
+
+	<Modifier id="MOD_ML_CHAMPAGNE_CITY_FLAT_HAPPINESS" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_RESOURCE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_CITY_HAS_BUILD_QUEUE"/>
+		</SubjectRequirements>
+		<Argument name="Amount">10</Argument>
+		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
+		<Argument name="ResourceType">RESOURCE_ML_CHAMPAGNE</Argument>
+		<Argument name="PercentMultiplier">false</Argument>
+	</Modifier>
+	<Modifier id="MOD_ML_CHAMPAGNE_CITY_HAPPINESS" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_RESOURCE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_CITY_HAS_BUILD_QUEUE"/>
+		</SubjectRequirements>
+		<Argument name="Amount">10</Argument>
+		<Argument name="YieldType">YIELD_HAPPINESS</Argument>
+		<Argument name="ResourceType">RESOURCE_ML_CHAMPAGNE</Argument>
+		<Argument name="PercentMultiplier">true</Argument>
+	</Modifier>
+
+    <Modifier id="MOD_ML_RARE_EARTHS_CITY_SCIENCE" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_RESOURCE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_CITY_HAS_BUILD_QUEUE"/>
+		</SubjectRequirements>
+		<Argument name="Amount">10</Argument>
+		<Argument name="ResourceType">RESOURCE_ML_RARE_EARTHS</Argument>
+		<Argument name="YieldType">YIELD_SCIENCE</Argument>
+		<Argument name="PercentMultiplier">true</Argument>
+	</Modifier>
+	<Modifier id="MOD_ML_RARE_EARTHS_CITY_PRODUCTION" collection="COLLECTION_ALL_CITIES" effect="EFFECT_CITY_ADJUST_YIELD_PER_RESOURCE">
+		<SubjectRequirements>
+			<Requirement type="REQUIREMENT_CITY_HAS_BUILD_QUEUE"/>
+		</SubjectRequirements>
+		<Argument name="Amount">10</Argument>
+		<Argument name="ResourceType">RESOURCE_ML_RARE_EARTHS</Argument>
+		<Argument name="YieldType">YIELD_PRODUCTION</Argument>
+		<Argument name="PercentMultiplier">true</Argument>
+	</Modifier>
+
+
+</GameEffects>

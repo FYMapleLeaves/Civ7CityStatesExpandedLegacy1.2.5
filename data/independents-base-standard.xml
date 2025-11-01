@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<CityStateTypes>
+        <Row CityStateType="AGRICULTURAL" Name="LOC_AGRICULTURAL_NAME" Weight="100" YieldType="YIELD_GOLD" DisperseRewardAmount="100"/>
+        <Row CityStateType="INDUSTRIAL" Name="LOC_INDUSTRIAL_NAME" Weight="100" YieldType="YIELD_PRODUCTION" DisperseRewardAmount="100"/>
+        <Row CityStateType="HAPPINESS" Name="LOC_HAPPINESS_NAME" Weight="100" YieldType="YIELD_HAPPINESS" DisperseRewardAmount="100"/>
+	</CityStateTypes>
+	<IndependentTribeTypes>
+
+	</IndependentTribeTypes>
+	<TribeTagSets>
+
+	</TribeTagSets>
+	<TribeCombatTags>
+
+	</TribeCombatTags>
+	<TribeRequiredCombatTags>
+
+	</TribeRequiredCombatTags>
+	<TribeForbiddenCombatTags>
+
+	</TribeForbiddenCombatTags>
+	<TribeScoutTagSets>
+
+	</TribeScoutTagSets>
+	<TribeCombatTagSets>
+
+	</TribeCombatTagSets>
+	<TribeCommanderTagSets>
+
+	</TribeCommanderTagSets>
+	<AiDefinitions>
+
+	</AiDefinitions>
+	<AiListTypes>
+
+	</AiListTypes>
+	<AiLists>
+
+	</AiLists>
+	<AiFavoredItems>
+
+	</AiFavoredItems>
+</Database>
